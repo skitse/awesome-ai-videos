@@ -22,7 +22,21 @@
 - README 里展示的成片
 - 能不能免费跑、好不好装、还有没有人维护
 
-头部仓库我们亲自看过样片再复核，看过的标 👀。评分标准见 [docs/rubric.md](docs/rubric.md)。
+头部的 49 个仓库，我们看了样片的抽帧（每条 12 帧），并读了 GitHub issue、B 站测评视频的评论和第三方测评文章，再加减分，标 👀。评分标准见 [docs/rubric.md](docs/rubric.md)，评价原始材料见 [data/reviews/](data/reviews/)。
+
+**这份评分能说明什么、不能说明什么：**
+
+能说明：
+- 哪些仓库证据多
+- 哪些仓库作者展示的样片好看
+- 哪些仓库要付费、不支持竖屏或中文、不能商用
+- 哪些仓库有用户报告过坑
+
+不能说明：
+- 拿同一个题目给它们，谁做得最好。我们没有逐个安装运行，抽帧也看不出节奏和声音。
+- 垂直类工具，比如 Vibe 知识大赏系、手绘讲解类，几乎没有第三方测评。
+
+要选工具，最可靠的办法仍然是拿同一个题目，把候选的几个都跑一遍。
 
 **来源不只 GitHub。**
 
@@ -36,7 +50,9 @@
 
 ### 先看这几条
 
-- 想做**中文知识短片**：看「知识讲解」里的 Vibe 知识大赏系。这是抖音上已经跑通的格式：画面全用代码画，字幕就是解说，卡在 BGM 拍点上。
+- 想做**中文知识短片**：看「知识讲解」里的 Vibe 知识大赏系。
+  - 这个格式已经跑通：画面全用代码画，字幕就是解说，卡在 BGM 拍点上。B 站上同名系列 5 条视频共 1714 万播放、44 万收藏。
+  - 但这些爆款用的是哪个工具，没有公开。复刻这个格式的十几个技能，目前都还没有独立测评。
 - 想**复刻一条你喜欢的爆款**：看「复刻爆款」。逐镜头拆解有免费工具。
 - 想做**惊艳的 MV**：看「作品源码」。B 站播放过百万的代码 MV，有几条开源了全部源码。
 - 不知道装什么：第三方实测里，不装任何技能的 Claude Code 也能做出合格的片。技能的价值在于带来风格、流程，或者让你能处理素材，并不决定片子能不能做出来。
@@ -44,11 +60,11 @@
 ### 列表
 
 <!-- LIST:START -->
-共收录 **433** 个仓库：S 级 16 个，A 级 129 个，B 级 148 个，C 级 140 个。下面每类列出 S、A、B 级；C 级和全部字段见 [`data/repos.csv`](data/repos.csv)。
+共收录 **433** 个仓库：S 级 14 个，A 级 130 个，B 级 149 个，C 级 140 个。下面每类列出 S、A、B 级；C 级和全部字段见 [`data/repos.csv`](data/repos.csv)。
 
-**433** repos: 16 S, 129 A, 148 B, 140 C. Each section lists S, A and B; every repo and field is in `data/repos.csv`.
+**433** repos: 14 S, 130 A, 149 B, 140 C. Each section lists S, A and B; every repo and field is in `data/repos.csv`.
 
-图例：📱 支持竖屏 · 🀄 支持中文 · 💰 必须付费 · ⚠️ 不可商用 · 🧪 通过第三方实测 · 📺 有 B 站视频介绍 · 👀 我们看过样片
+图例：📱 支持竖屏 · 🀄 支持中文 · 💰 必须付费 · ⚠️ 不可商用 · 🧪 通过第三方实测 · 📺 有 B 站视频介绍 · 👀 看过样片抽帧，部分参考了用户评价
 
 
 ### 知识讲解 · Explainers
@@ -58,9 +74,9 @@
 | **A** | 87 | [vincentsch/explainroo](https://github.com/vincentsch/explainroo) [样片](https://github.com/user-attachments/assets/6dd5dc32-c975-4e0e-8cd4-2ef3ccc11e61) | 1.6k | Agent 写稿与 scenes.js，本地 Kokoro 配音、逐词定时，渲出讲解视频<br><sub>👀 画面干净但偏简单；横评里出片最快</sub> | 📱🀄🧪👀 |
 | **S** | 87 | [HeyChengC/wallstreet-explainer](https://github.com/HeyChengC/wallstreet-explainer) [样片](https://github.com/HeyChengC/wallstreet-explainer/blob/HEAD/examples/nvda-vertical/sample.gif) | 1.6k | 财经科技解读短片：真人口播或无人出镜，自动配新闻截图、实拍与图表<br><sub>👀 中文财经解读排版成熟；口播部分用数字人</sub> | 📱🀄👀 |
 | **S** | 83 | [HeyChengC/vibe-knowledge-film](https://github.com/HeyChengC/vibe-knowledge-film) [样片](https://github.com/HeyChengC/vibe-knowledge-film/blob/HEAD/examples/fold_C.gif) | 2.0k | 抖音式 Vibe 知识大赏短片：夜曲、寓言两种画风，先出 30 秒样片再做全片<br><sub>👀 看过《鸽子的迷信》《折叠》两段：插画舞台演心理实验、深色连续缩放讲机制，中文排版讲究，完成度很高</sub> | 🀄👀 |
-| **S** | 82 | [geeklee/srt-whiteboard-animation](https://github.com/geeklee/srt-whiteboard-animation) [样片](https://github.com/geeklee/srt-whiteboard-animation/blob/HEAD/examples/scene-01-monkey-mountain-stream.gif) | 6.1k | 把 SRT 字幕做成暖米黄纸张底的流式笔迹白板手绘动画 MP4<br><sub>👀 中文白板手绘，手持笔逐笔画出，干净成熟</sub> | 🀄👀 |
 | **A** | 82 | [cclank/lanshu-create-ai-presenter-video](https://github.com/cclank/lanshu-create-ai-presenter-video) [样片](https://lanshuagent.com/media/2090436108115136643-yEcbdXq1vqOmVYK3.mp4) | 3.1k | 话题或脚本变讲解视频：数字人讲解员配同步字幕，或选风格化讲解<br><sub>👀 主打数字人讲解员，不是代码动画</sub> | 📱🀄👀 |
 | **S** | 82 | [threerocks/sweety-handdraw-video](https://github.com/threerocks/sweety-handdraw-video) [样片](https://github.com/threerocks/sweety-handdraw-video/releases/download/v1.2/docs--media--snake-story.mp4) | 1.4k | 主题或文章做成逐笔描线、手写字幕、有配音的手绘口播讲解视频<br><sub>👀 中文手绘逐笔描线，画面成熟，适合心理和情绪类讲解</sub> | 🀄👀 |
+| **A** | 80 | [geeklee/srt-whiteboard-animation](https://github.com/geeklee/srt-whiteboard-animation) [样片](https://github.com/geeklee/srt-whiteboard-animation/blob/HEAD/examples/scene-01-monkey-mountain-stream.gif) | 6.1k | 把 SRT 字幕做成暖米黄纸张底的流式笔迹白板手绘动画 MP4<br><sub>👀 中文白板手绘成熟；用户评价两极，有人说丝滑，有人说画得简陋</sub> | 🀄👀 |
 | **A** | 80 | [andyhuo520/vibe-knowledge](https://github.com/andyhuo520/vibe-knowledge) [样片](https://github.com/andyhuo520/vibe-knowledge/releases/download/v1.0.0/style-flash-42s.mp4) | 1.2k | 一个知识点做成有旁白、每句有出处的 1080p60 知识短片，44 套风格<br><sub>👀 中文知识短片多风格，信息密度高</sub> | 🀄👀 |
 | **A** | 80 | [0xS4N4TG/papercut-explainer](https://github.com/0xS4N4TG/papercut-explainer) [样片](https://github.com/0xS4N4TG/papercut-explainer/blob/HEAD/docs/img/hello-reel.gif) | 309 | 分层纸雕风竖屏讲解短片，9 个 skill 加 Remotion 组件库<br><sub>👀 竖屏剪纸风，角色、视差和字幕都做得精致</sub> | 📱👀 |
 | **A** | 77 | [liangdabiao/whiteboard-teacher-video](https://github.com/liangdabiao/whiteboard-teacher-video) [样片](https://www.bilibili.com/video/BV1mpn96UE7B/) | 638 | 把讲解稿变成手绘逐笔绘出的白板讲解视频，五套风格，自动配音效 | 📱🀄 |
@@ -74,7 +90,6 @@
 | **A** | 75 | [wchhywizd/vibe-knowledge-interactive](https://github.com/wchhywizd/vibe-knowledge-interactive) [样片](https://github.com/wchhywizd/vibe-knowledge-interactive/blob/HEAD/assets/hook-birthday.gif) | 48 | Vibe 知识大赏风知识短片，互动式开场，带 100 条爆款数据与选题<br><sub>👀 中文互动式反常识开场，画面偏暗</sub> | 🀄👀 |
 | **A** | 74 | [Cuongyd196/remotion-cuongit-template](https://github.com/Cuongyd196/remotion-cuongit-template) [样片](https://www.tiktok.com/@cuongit96/video/7680218859495804180) | 273 | 五个 Remotion 技能，做 9:16 科技短视频：话题讲解、GitHub 仓库介绍、A vs B 对比、纸艺 3D | 📱 |
 | **A** | 74 | [vibe-motion/remotion-code-motion-explainer](https://github.com/vibe-motion/remotion-code-motion-explainer) [样片](https://github.com/vibe-motion/remotion-code-motion-explainer/blob/HEAD/assets/showcase/code-motion-promo-30s.mp4) | 51 | 脚本旁白转可编辑 Remotion 讲解动画，内置 63 个镜头库 | 📱🀄 |
-| **A** | 73 | [Vincentwei1021/video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft) [样片](https://vincentwei1021.github.io/video-talkcraft/) | 2.8k | 口播稿加成品配音，字级对齐后渲出动效字卡解说成片 | 📱🀄⚠️ |
 | **A** | 73 | [ChenShuo2004/cs-board](https://github.com/ChenShuo2004/cs-board) [样片](https://github.com/ChenShuo2004/cs-board/blob/main/examples/scene-01-monkey-mountain-banana-whiteboard.gif) | 819 | 参考声音加中文文案自动生成白板手绘动画讲解视频 | 📱🀄💰 |
 | **A** | 73 | [chuspeeism/dashi-animationstyle](https://github.com/chuspeeism/dashi-animationstyle) [样片](https://github.com/chuspeeism/dashi-animationstyle/blob/main/docs/7_手绘笔记.gif) | 518 | 把中文知识口播做成 7 种画风讲解动画，Claude 写 HTML/Canvas 逐帧画 | 🀄 |
 | **A** | 73 | [lazypay/Archscribe](https://github.com/lazypay/Archscribe) [样片](https://github.com/lazypay/Archscribe/blob/HEAD/assets/previews/homepage-panorama.gif) | 400 | 由 JSON 生成手绘风动态架构图与流程图：Excalidraw 源文件、PNG 与会动的 GIF | 🀄 |
@@ -82,6 +97,7 @@
 | **A** | 73 | [SunandBean/paper2video](https://github.com/SunandBean/paper2video) [样片](https://github.com/SunandBean/paper2video/blob/HEAD/docs/demo.gif) | 65 | arXiv 论文转带配音、逐条核实的 1080p 讲解视频，另出竖版短片 | 📱 |
 | **A** | 71 | [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) [样片](https://github.com/user-attachments/assets/e2771c68-a28c-4459-ac5a-a5b685181eeb) | 4.1k | 一个主题生成黑底动效图解讲解片，带配音、字幕、章节进度条 | 🀄⚠️ |
 | **A** | 71 | [hi-nikola/hand-drawn-explainer-video-nikola](https://github.com/hi-nikola/hand-drawn-explainer-video-nikola) [样片](https://github.com/hi-nikola/hand-drawn-explainer-video-nikola/blob/main/examples/stroke-story/steve-jobs/steve-jobs-biography.mp4) | 539 | 主题或文稿做成讲一部分画一部分的中文手绘讲解视频，交付 MP4 与字幕 | 🀄 |
+| **A** | 70 | [Vincentwei1021/video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft) [样片](https://vincentwei1021.github.io/video-talkcraft/) | 2.8k | 口播稿加成品配音，字级对齐后渲出动效字卡解说成片<br><sub>👀 用户报告一次约 150 元的额度事故、线条过细；非商用许可</sub> | 📱🀄⚠️👀 |
 | **A** | 70 | [showlab/Code2Video](https://github.com/showlab/Code2Video) [样片](https://github.com/user-attachments/assets/d906423f-734a-41c9-b102-b113ad3b3c25) | 2.5k | 用大模型生成 Manim 代码，自动做出教学讲解视频 | 🀄💰 |
 | **A** | 70 | [sunxiayi/make-blender-education-video-skill](https://github.com/sunxiayi/make-blender-education-video-skill) [样片](https://github.com/user-attachments/assets/952a50de-8dce-4ac0-97fb-eaf98bd62518) | 89 | Blender 做的英文电影感科普视频（H100、心脏泵血等），含事实核查流程 | 🀄 |
 | **A** | 70 | [showheyohtaki/motion-explainer](https://github.com/showheyohtaki/motion-explainer) [样片](https://github.com/showheyohtaki/motion-explainer/blob/HEAD/assets/preview.gif) | 84 | 为你的领域做「24 个名词」讲解动画：3 条循环视频加速查表 | 🀄 |
@@ -120,7 +136,7 @@
 
 | 级 | 分 | 仓库 | ★ | 做什么 | 标记 |
 |:-:|--:|---|--:|---|---|
-| **S** | 87 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) [样片](https://github.com/JuneYaooo/rea-video/blob/HEAD/docs/cases/videos/salted_egg.mp4) | 18.9k | 逐镜头拆解任意视频：拍摄、AI 生成还是代码，及如何复刻<br><sub>👀 原片与复刻并排对比，拆解结果可信</sub> | 🀄👀 |
+| **S** | 87 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) [样片](https://github.com/JuneYaooo/rea-video/blob/HEAD/docs/cases/videos/salted_egg.mp4) | 18.9k | 逐镜头拆解任意视频：拍摄、AI 生成还是代码，及如何复刻<br><sub>👀 原片与复刻并排对比可信；B 站多条实测称赞拆镜头这一步，但还没人晒出复刻成片</sub> | 🀄👀 |
 | **S** | 82 | [edenfunf/reelmimic](https://github.com/edenfunf/reelmimic) [样片](https://github.com/edenfunf/reelmimic/blob/HEAD/docs/assets/demo-sugar.gif) | 2.1k | 拆解参考视频的节奏与画风，用多 agent 做同风格的 2D 动画片<br><sub>👀 复刻出的 2D 动画角色可爱、镜头完整</sub> | 🀄👀 |
 | **A** | 82 | [kaomei/explainer-video](https://github.com/kaomei/explainer-video) [样片](https://kaomei.github.io/explainer-video/) | 470 | 132 套 Three.js、WebGL、Canvas 模板，复刻 100 多个热门 YouTube 讲解频道风格，一句话出 1080p 成片 | 📱🀄 |
 | **A** | 78 | [blixvip/MotionClone](https://github.com/blixvip/MotionClone) [样片](https://github.com/blixvip/MotionClone/blob/main/docs/images/motionclone-in-action.gif) | 724 | 参考视频重建为可编辑的 HyperFrames 项目，并对比原片后导出 MP4<br><sub>👀 样片是工具界面演示</sub> | 🀄👀 |
@@ -150,7 +166,7 @@
 | **S** | 95 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) [样片](https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/swiss-motion.mp4) | 29.5k | 99 种电影风格库，选一个风格，agent 用代码做出短片<br><sub>👀 瑞士平面风样片排版讲究、节奏清楚，99 种风格各有 demo</sub> | 📱🀄📺👀 |
 | **S** | 89 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) [样片](https://github.com/alchaincyf/huashu-design/releases/download/v3.0.0/launch-3.0.mp4) | 32.2k | 一句话让 agent 做产品发布动画、可点击原型、PPT 和信息图<br><sub>👀 中文版式和动画完成度高，视频只是其中一项能力</sub> | 🀄👀 |
 | **S** | 89 | [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) [样片](https://vincentwei1021.github.io/mg-styles-15/) | 4.9k | 15 种 MG 动态设计风格，各一支 10 秒成片，附提示词和完整源码<br><sub>👀 15 种 MG 风格差异明显，可当风格参照</sub> | 📱🀄👀 |
-| **A** | 88 | [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) [样片](https://github.com/ConardLi/garden-skills/blob/HEAD/dist/imgs/motion-showreel/afterglow.webp) | 16.7k | Agent Skills 合集，含代码渲染短视频 motion-showreel 与网页演示视频 skill | 🀄📺 |
+| **A** | 88 | [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) [样片](https://github.com/ConardLi/garden-skills/blob/HEAD/dist/imgs/motion-showreel/afterglow.webp) | 16.7k | Agent Skills 合集，含代码渲染短视频 motion-showreel 与网页演示视频 skill<br><sub>👀 用户有人认可，也有人说有 AI 味、导出卡死</sub> | 🀄📺👀 |
 | **S** | 86 | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) [样片](https://github.com/iart-ai/motion-skills/blob/HEAD/iart-showcase.gif) | 3.1k | 教 agent 做 MG 动画、图表动画、竖屏短视频和口播 B-roll 的技能包<br><sub>👀 样片风格多、色彩和字体完成度高</sub> | 📱🧪👀 |
 | **A** | 85 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) [样片](https://vincentwei1021.github.io/video-shotcraft/showcase.html) | 26.9k | 抓取真实页面，套用镜头配方库，用 Remotion 做产品宣传片 | 🀄 |
 | **S** | 84 | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) [样片](https://github.com/artemnovitckii/claude-animation-skills/blob/HEAD/docs/all-styles.gif) | 2.7k | 十六种风格竖屏动画 skill：PS2、Sims、Roblox、Vox 拼贴等<br><sub>👀 16 种竖屏风格，样片丰富且各不相同</sub> | 📱👀 |
@@ -267,7 +283,6 @@
 | **A** | 73 | [SyedBahjat/claude-stickman-shorts](https://github.com/SyedBahjat/claude-stickman-shorts) [样片](https://github.com/SyedBahjat/claude-stickman-shorts/blob/HEAD/examples/videos/lasttrain-p1.mp4) | 53 | 火柴人互动故事短片，并可克隆任意视频格式，竖屏出 Shorts/Reels | 📱 |
 | **A** | 72 | [qualixar/brief2mp4](https://github.com/qualixar/brief2mp4) [样片](https://youtu.be/aP2wHwG_dSA) | 122 | 写一份 brief 出成片 MP4：动效、讲解、纪录片、Shorts、3D 动画 | 📱 |
 | **A** | 71 | [trustfuture/simon-skills](https://github.com/trustfuture/simon-skills) [样片](https://github.com/trustfuture/simon-skills/releases/download/readme-assets-v1/inv-hook.gif) | 592 | 一句选题出片的不露脸视频 skill：调查长片与手绘白板讲解 | 🀄 |
-| **A** | 70 | [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | 11.6k | 发一条消息，agent 生成火柴人动画视频，含脚本、配音和字幕<br><sub>👀 火柴人加强对比色，画面冲击力强</sub> | 📱🀄👀 |
 | **A** | 70 | [talsiach/take-one](https://github.com/talsiach/take-one) [样片](https://github.com/user-attachments/assets/f2e005dc-b6b0-4023-b3d7-9bd958643022) | 553 | 一句话出发布片、广告或 MV：定创意写脚本、做画面配音乐剪辑，再审看修改 |  |
 | **B** | 69 | [869413421/ai-moive-studio](https://github.com/869413421/ai-moive-studio) [样片](https://www.bilibili.com/video/BV1DpvaB8EDE/) | 1.7k | 小说剧本到角色、分镜、视频节点的无限画布 AI 视频创作工作台 | 🀄💰 |
 | **B** | 69 | [CryptoYuyyy02/stickman-video-director](https://github.com/CryptoYuyyy02/stickman-video-director) [样片](https://github.com/CryptoYuyyy02/stickman-video-director/blob/HEAD/demo/icarus-b8.mp4) | 270 | 给 Muse 用的火柴人故事短片技能：分场生成、中文配音、配乐、字幕、ffmpeg 拼接 | 🀄 |
@@ -280,6 +295,7 @@
 | **B** | 67 | [Alisa0808/vox-director](https://github.com/Alisa0808/vox-director) [样片](https://github.com/user-attachments/assets/ed08d230-7bcb-4b48-a17d-23c079208f9f) | 3.6k | 一个主题自动生成 Vox 风格纸拼贴讲解/广告片，含配音配乐字幕 | 📱💰 |
 | **B** | 67 | [luispablovillasenor-afk/shorts-animados-claude](https://github.com/luispablovillasenor-afk/shorts-animados-claude) [样片](https://github.com/luispablovillasenor-afk/shorts-animados-claude/blob/HEAD/ejemplos/video-alejandro-caricatura.mp4) | 103 | 西语 skill：2D角色加3D世界的竖屏故事短片，或Blender写实3D | 📱 |
 | **B** | 66 | [linyqh/NarratoAI](https://github.com/linyqh/NarratoAI) | 12.1k | 自动化影视解说：LLM 写文案、剪辑、配音、生成字幕 | 🀄 |
+| **B** | 66 | [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | 11.6k | 发一条消息，agent 生成火柴人动画视频，含脚本、配音和字幕<br><sub>👀 画面冲击力强；但用户报告长片内存爆满、有人改 34 版才做完 20 秒</sub> | 📱🀄👀 |
 | **B** | 66 | [10291124jcjc-dotcom/ancient-rap-battle](https://github.com/10291124jcjc-dotcom/ancient-rap-battle) [样片](https://github.com/user-attachments/assets/9c620e92-4e5d-4da9-93ff-3ef39cfedbe6) | 265 | 一句话做古人说唱对决短视频：写词、做歌、即梦生成画面、对口型、剪辑字幕 | 🀄💰 |
 | **B** | 65 | [liangdabiao/story-handdrawn-remotion](https://github.com/liangdabiao/story-handdrawn-remotion) [样片](https://www.bilibili.com/video/BV1a23Z6jEkn/) | 41 | 故事文本转手绘日记漫画风竖屏视频，文字到黑白到彩色三段擦除 | 📱🀄 |
 | **B** | 64 | [openclaw-easy/ViralMint](https://github.com/openclaw-easy/ViralMint) [样片](https://github.com/openclaw-easy/ViralMint/blob/HEAD/docs/screenshots/clipper-bench.webp) | 230 | 本地AI剪辑器：长视频切片、脚本成片、动效图形 | 📱🀄 |
@@ -319,7 +335,7 @@
 
 | 级 | 分 | 仓库 | ★ | 做什么 | 标记 |
 |:-:|--:|---|--:|---|---|
-| **S** | 89 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) [样片](https://static.heygen.ai/hyperframes-oss/homepage/showcase/hq/website-to-launch-v1.mp4) | 102.3k | 用 HTML 写视频、由 agent 驱动渲染的产品发布片、解说片和 YouTube 单集<br><sub>👀 官方发布片精致，但横评里出片最慢</sub> | 🧪📺👀 |
+| **A** | 85 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) [样片](https://static.heygen.ai/hyperframes-oss/homepage/showcase/hq/website-to-launch-v1.mp4) | 102.3k | 用 HTML 写视频、由 agent 驱动渲染的产品发布片、解说片和 YouTube 单集<br><sub>👀 官方发布片精致；但 B 站用户多说成片像 PPT、要反复抽卡，一条同题对比里比 Remotion 慢且贵</sub> | 🧪📺👀 |
 | **S** | 85 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) [样片](https://github.com/user-attachments/assets/9fdfd7b6-121b-4b49-bbf4-6f34d240f3a5) | 7.1k | 用 Rust 把每一帧写成 SVG 树来渲染视频，配 agent 技能快速迭代<br><sub>👀 样片有艺术感，转场流畅</sub> | 📱👀 |
 | **A** | 78 | [staryone/motlab](https://github.com/staryone/motlab) [样片](https://github.com/user-attachments/assets/5e2ff219-697c-459f-a273-f36cb11db1d1) | 784 | 场景即 canvas 代码的视频引擎，agent 按参考写场景，无头 Chrome 渲染到 4K<br><sub>👀 样片是产品演示，不是成片</sub> | 📱👀 |
 | **A** | 76 | [ZLHad/OpenVideoHarness](https://github.com/ZLHad/OpenVideoHarness) [样片](https://zlhad.top/OpenVideoHarness/docs/site/?lang=en#studio) | 57 | 一句话让 agent 写代码出片，12 种片型、43 种风格、5 个引擎，带 Studio 复审窗口 | 📱🀄 |
@@ -431,7 +447,7 @@ What is different here:
   - what the README shows of the finished film
   - whether it runs free, installs in one line, and is maintained
 
-  We watched the samples of the top repos before finalising their grade; those are marked 👀. See [docs/rubric.md](docs/rubric.md).
+  For the top 49 repos we looked at 12-frame contact sheets of the samples and read GitHub issues, Bilibili comments and third-party reviews before finalising the grade (marked 👀). The score shows evidence and red flags; it does not show which tool makes the best film from the same brief — nobody, us included, has run that test for the niche explainer tools. See [docs/rubric.md](docs/rubric.md).
 - **Sources go beyond GitHub.** We merged 11 similar lists and pulled the GitHub links from the descriptions of 758 Bilibili videos, where many Chinese tutorials and viral films publish their repos.
 - **Flags for what actually stops you:** Chinese text, vertical 9:16, commercial use, required payment.
 

@@ -40,12 +40,12 @@
   "note": "中文版式和动画完成度高，视频只是其中一项能力"
  },
  "geeklee/srt-whiteboard-animation": {
-  "adj": 4,
-  "note": "中文白板手绘，手持笔逐笔画出，干净成熟"
+  "adj": 2,
+  "note": "中文白板手绘成熟；用户评价两极，有人说丝滑，有人说画得简陋"
  },
  "kaomei/stickman-video-director": {
-  "adj": 4,
-  "note": "火柴人加强对比色，画面冲击力强"
+  "adj": 0,
+  "note": "画面冲击力强；但用户报告长片内存爆满、有人改 34 版才做完 20 秒"
  },
  "dmtrKovalenko/fframes": {
   "adj": 3,
@@ -61,7 +61,7 @@
  },
  "JuneYaooo/rea-video": {
   "adj": 3,
-  "note": "原片与复刻并排对比，拆解结果可信"
+  "note": "原片与复刻并排对比可信；B 站多条实测称赞拆镜头这一步，但还没人晒出复刻成片"
  },
  "HeyChengC/wallstreet-explainer": {
   "adj": 3,
@@ -72,8 +72,8 @@
   "note": "大字排版张力强"
  },
  "heygen-com/hyperframes": {
-  "adj": 2,
-  "note": "官方发布片精致，但横评里出片最慢"
+  "adj": -2,
+  "note": "官方发布片精致；但 B 站用户多说成片像 PPT、要反复抽卡，一条同题对比里比 Remotion 慢且贵"
  },
  "alchaincyf/huashu-motion": {
   "adj": 2,
@@ -166,11 +166,15 @@
  "ConardLi/garden-skills": {
   "adj": 0,
   "category": "动效与风格",
-  "note": ""
+  "note": "用户有人认可，也有人说有 AI 味、导出卡死"
  },
  "tt-a1i/archify": {
   "adj": 0,
   "category": "其他",
   "note": ""
+ },
+ "Vincentwei1021/video-talkcraft": {
+  "adj": -3,
+  "note": "用户报告一次约 150 元的额度事故、线条过细；非商用许可"
  }
 }

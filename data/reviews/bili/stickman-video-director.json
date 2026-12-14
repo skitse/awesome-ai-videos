@@ -1,0 +1,111 @@
+{
+ "tool": "stickman-video-director",
+ "videos": [
+  {
+   "bvid": "BV11gyXzHEAn",
+   "aid": 117666467548065,
+   "title": "我用开源 Skill 做了条 8 分钟火柴人视频",
+   "up": "依林Zero",
+   "duration": 93,
+   "pubdate": "2026-11-23",
+   "view": 400,
+   "like": 9,
+   "fav": 49,
+   "reply": 4,
+   "desc": "这条视频我用 stickman-video-director 的导演模式做的。先让它出分镜和提示词，再把每段提示词放进 Gemini Flow 生成画面，最后导入剪映拼起来。我这次没有用自动成片模式。Skill 放在评论区了，大家可以拿去试试呀。",
+   "comments": [
+    {
+     "like": 0,
+     "text": "求skill谢谢",
+     "sub": [
+      "https://github.com/kaomei/stickman-video-director.git"
+     ]
+    },
+    {
+     "like": 0,
+     "text": "skill呢",
+     "sub": [
+      "https://github.com/kaomei/stickman-video-director.git"
+     ]
+    }
+   ]
+  },
+  {
+   "bvid": "BV1jq16zuEVH",
+   "aid": 117715238918804,
+   "title": "改了34版！揭秘纯代码拼火柴人动画幕后",
+   "up": "进击的Eva_火柴人版",
+   "duration": 176,
+   "pubdate": "2026-12-02",
+   "view": 218,
+   "like": 2,
+   "fav": 6,
+   "reply": 1,
+   "desc": "掀开一段 20 秒纯代码午夜规则怪谈动画的工程底牌，拆解 11 张分层素材与 34 版真实踩坑记录（stickman-video-director 纯代码路线）。\n\n顺手聊聊把这套资产复用思路拿来做沙雕熊猫头漫剧的可行边界，目前细节仍在持续打磨。",
+   "comments": [
+    {
+     "like": 1,
+     "text": "熊猫头 再次回归 我觉得是很可行的",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "bvid": "BV1PCyWzTEHg",
+   "aid": 117647777732847,
+   "title": "github上stickman-video-director制作效果",
+   "up": "池一鸣",
+   "duration": 46,
+   "pubdate": "2026-11-20",
+   "view": 188,
+   "like": 3,
+   "fav": 0,
+   "reply": 1,
+   "desc": "github超火的stickman-video-director",
+   "comments": [
+    {
+     "like": 0,
+     "text": "是得用克劳德做吗",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "bvid": "BV1M916ztEG4",
+   "aid": 117715255695377,
+   "title": "纯代码画希腊神话！拆解3万字防翻车门禁",
+   "up": "进击的Eva_火柴人版",
+   "duration": 166,
+   "pubdate": "2026-12-02",
+   "view": 145,
+   "like": 3,
+   "fav": 5,
+   "reply": 3,
+   "desc": "灵感来自海外 165 万粉神话科普大号，拆解开源工具里近 3 万字的纯代码希腊神话防翻车门禁（stickman-video-director 的 B8 希腊神话风）。\n\n包含身体部位契约、反关节避坑、共同世界坐标与 2.5 秒停滞红线，首次本地运行需装 Node 和 FFmpeg。",
+   "comments": [
+    {
+     "like": 0,
+     "text": "博主博主 回我一下",
+     "sub": [
+      "你私信我了吗？",
+      "回复 @有情有义的朋友 :来了，这两天忘记打开b站了抱歉"
+     ]
+    }
+   ]
+  },
+  {
+   "bvid": "BV1EYywzeEbx",
+   "aid": 117771459363322,
+   "title": "【开源神器】11k Star！一句话全自动生成火柴人动画，20 种画风 + 本地代码渲染 0 视频 Token（stickman-video-director）",
+   "up": "马小帮",
+   "duration": 38,
+   "pubdate": "2026-12-12",
+   "view": 118,
+   "like": 7,
+   "fav": 4,
+   "reply": 0,
+   "desc": "GitHub 开源项目 kaomei/stickman-video-director 实战分享！ 支持 A 模式（模型引擎）与 B 模式（代码引擎，本地渲染不耗视频模型 Token），内置 20 种实操验证画风，装进 WorkBuddy / Codex / Claude Code 等 AI 助手，一句话完成脚本、配音、字幕、音效到成片全流程。\n项目地址：https://github.com/kaomei/stickman-video-director",
+   "comments": []
+  }
+ ]
+}

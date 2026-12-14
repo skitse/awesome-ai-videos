@@ -1,0 +1,27 @@
+{
+ "tool": "reelmimic",
+ "videos": [
+  {
+   "bvid": "BV1UXJa6REAE",
+   "aid": 117454034437039,
+   "title": "丢一支喜欢的视频，AI 团队还你同款风格新片｜ReelMimic 上手（GitHub 开源）",
+   "up": "难言哟y",
+   "duration": 199,
+   "pubdate": "2026-10-17",
+   "view": 29,
+   "like": 1,
+   "fav": 0,
+   "reply": 2,
+   "desc": "开源项目 ReelMimic（edenfunf/reelmimic）：给它一支参考视频加一句需求，它先拆解剪辑节奏、镜头、转场、配色和运镜，出企划给你确认，再由多个 AI（Claude Code 或 Codex）分工制作并互相审片，做出同风格的原创 2D 动画。支持矢量、水彩、蜡笔、像素、剪纸、白板、日漫七种画风，本地运行。本期讲能力、安装、第一支片和避坑。GitHub 约 3.4k stars，MIT 开源。",
+   "comments": [
+    {
+     "like": 0,
+     "text": "我说为什么看到才36颗星，包括我点的？",
+     "sub": [
+      "Star and fork counts were reset to zero on October 20, 2026 because the repository was accidentally made private for a short time. The project is still actively maintained. 原来如此."
+     ]
+    }
+   ]
+  }
+ ]
+}

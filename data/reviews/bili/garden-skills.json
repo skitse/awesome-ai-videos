@@ -1,0 +1,53 @@
+{
+ "tool": "garden-skills",
+ "videos": [
+  {
+   "bvid": "BV1DxRdB5Evc",
+   "aid": 116545011326210,
+   "title": "garden-skills：4个生产级Skill让AI编程助手战斗力翻倍 | Claude Code/Cursor通用",
+   "up": "AI技术投降派",
+   "duration": 422,
+   "pubdate": "2026-05-10",
+   "view": 1378,
+   "like": 24,
+   "fav": 88,
+   "reply": 1,
+   "desc": "你的Claude Code、Cursor、Codex其实有一个隐藏的技能系统，只需要一个文件夹就能让AI自动学会新能力。今天介绍的garden-skills就是把这个机制用到极致的开源项目。\n这个项目来自ConardLi，MIT协议开源，包含四个生产级Skill，每个都解决一个真实痛点。web-design-engineer专门对付AI生成网页的\"千篇一律症\"，内置反套路黑名单和520行高级模式参考库，让你的AI助手从码农变身设计工程师。web-video-presentation能把脚本一键变成16:9视频演示，支持多种视觉主题和点击驱动播放。gpt-image-2提供80多个结构化Prompt模板，覆盖海报、UI模型、技术图表等18个视觉类别，支持三种运行模式自动适配环境。kb-retriever解决本地知识库检索问题，渐进式搜索不爆上下文窗口，对PDF和Excel强制\"先学习后处理\"。\n00:00 你用的AI工具有隐藏技能系统 00:54 什么是Skill？SKILL.md格式详解 01:50 web-design-engineer：把网页从能用变惊艳 02:49 web-video-presentation：脚本一键变视频演示 03:52 gpt-image-2：80+ Prompt模板的图像生成 04:53 kb-retriever：不爆上下文的知识库检索 05:57 六",
+   "comments": [
+    {
+     "like": 0,
+     "text": "Ai能力强，帮我解决的麻烦事早就把会员费赚回来了。ㄨ",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "bvid": "BV12MEg6pEz8",
+   "aid": 116713957955814,
+   "title": "ConardLi/garden-skills：花园老师的 4 个 AI 创作神级 Skill",
+   "up": "兔子老大小白",
+   "duration": 299,
+   "pubdate": "2026-06-10",
+   "view": 645,
+   "like": 8,
+   "fav": 27,
+   "reply": 0,
+   "desc": "ConardLi（花园老师）的 garden-skills 是一个精心设计的 Agent Skills 集合，包含 4 个面向创作场景的生产级 Skill。\n\n- web-video-presentation：把文章变成可录屏的 16:9 网页演示，23 套主题\n- web-design-engineer：25 套风格配方，反 AI 设计俗套\n- gpt-image-2：79 个提示词模板，3 种运行模式\n- kb-retriever：本地知识库渐进检索\nGitHub 仓库: https://github.com/ConardLi/garden-skills",
+   "comments": []
+  },
+  {
+   "bvid": "BV11C4q6QE9N",
+   "aid": 117568975145526,
+   "title": "【开源精选】斩获 14k+ 星！garden-skills 究竟有多强？深度体验与上手",
+   "up": "每日Github",
+   "duration": 107,
+   "pubdate": "2026-11-06",
+   "view": 216,
+   "like": 0,
+   "fav": 13,
+   "reply": 0,
+   "desc": "【项目简介】ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more. 【开源地址】https://github.com/ConardLi/garden-skills 【Star 数】14k+  喜欢本期内容的小伙伴，欢迎点赞、投币、收藏并关注我！每天带你探索前沿提效黑科技！",
+   "comments": []
+  }
+ ]
+}

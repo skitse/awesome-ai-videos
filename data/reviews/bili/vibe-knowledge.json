@@ -1,0 +1,33 @@
+{
+ "tool": "vibe-knowledge",
+ "videos": [
+  {
+   "bvid": "BV1nhWL66ERA",
+   "aid": 117595969690294,
+   "title": "Codex+ vibe-knowledge 科普短片创作实测",
+   "up": "bili_3747581953838761",
+   "duration": 132,
+   "pubdate": "2026-11-11",
+   "view": 101,
+   "like": 3,
+   "fav": 3,
+   "reply": 0,
+   "desc": "不用专业剪辑软件，只通过和 Codex 对话，能不能做出一条完整的知识科普短片？\n\n我用 vibe-knowledge Skill 实测了一遍：写脚本、选画风、生成分镜、接入 MiniMax 配音，再逐句校对字幕，最后成功做出了两条不同风格的科普短片。\n\n整个流程比想象中轻松，但字幕同步确实需要耐心调整。\n\n想要这个 Skill 的朋友，在评论区留言“感谢分享”，我把地址私信发给你。\n\n#AI工具 #Codex #AI视频 #科普短片 #人工智能",
+   "comments": []
+  },
+  {
+   "bvid": "BV14E4e6GEY8",
+   "aid": 117566727001470,
+   "title": "vibe-knowledge 入门：用 Claude Code 做有出处的科普短片",
+   "up": "今夜未必有风",
+   "duration": 98,
+   "pubdate": "2026-11-06",
+   "view": 20,
+   "like": 0,
+   "fav": 1,
+   "reply": 0,
+   "desc": "用月相举例，演示如何从选题走到可审查的事实清单、旁白与分镜，再决定是否继续生成。依据官方文档制作，本片未安装或运行主题项目。画面为原创讲解示意，封面主体由 AI 生成，旁白由本地 Kokoro 合成。\n\n官方仓库 https://github.com/andyhuo520/vibe-knowledge\n官方技能 https://github.com/andyhuo520/vibe-knowledge/blob/main/skills/vibe-knowledge/SKILL.md\n素材说明 https://github.com/andyhuo520/vibe-knowledge/blob/main/NOTICE.md\n来源视频 https://www.bilibili.com/video/BV1Sj4468EZz/\n\n复制给 Claude Code：做一期知识大赏，月相为什么每天在变？用基础档和蓝图专利图风格，先给事实清单和三镜头分镜，停在生成确认前。\n预期看到事实清单、脚本和分镜。先逐条核对原始出处与画面，确认后才配音、渲染及质检。基础档不消耗 Renoise 积分，Claude Code 和 MiMo 另按各自条件使用。\n\n00:00 从一个问题到一条知识短片\n00:13 三个确认点\n00:30 两份技能和两档制作\n00:44 安装和依赖\n01:00 月相分镜示例\n01:19 ",
+   "comments": []
+  }
+ ]
+}

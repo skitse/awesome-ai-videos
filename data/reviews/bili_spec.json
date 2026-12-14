@@ -1,0 +1,22 @@
+{
+ "vibe-knowledge-film": {"search": ["vibe-knowledge-film", "Vibe知识大赏 skill 开源", "Vibe知识大赏 代码 教程"], "match": ["vibe-knowledge-film", "HeyChengC"]},
+ "vibe-zhishi": {"search": ["vibe-zhishi", "Vibe知识大赏 skill"], "match": ["vibe-zhishi", "gnipbao"]},
+ "vibe-knowledge": {"search": ["andyhuo520 vibe-knowledge", "vibe知识大赏 44套风格"], "match": ["andyhuo520", "vibe-knowledge"]},
+ "leaderai-media-toolkit": {"search": ["Vibe知识大赏Skill 自费", "leaderai-media-toolkit"], "match": ["leaderai", "AzenYes"]},
+ "vibe-genre": {"search": ["Vibe知识大赏", "vibe知识大赏 怎么做", "vibe知识大赏 AI"], "match": ["vibe知识", "vibe 知识"]},
+ "sweety-handdraw-video": {"search": ["sweety-handdraw-video", "手绘口播 skill 开源", "AI 手绘讲解视频 skill"], "match": ["sweety", "threerocks"]},
+ "srt-whiteboard-animation": {"search": ["srt-whiteboard-animation", "白板手绘动画 skill"], "match": ["srt-whiteboard", "geeklee"]},
+ "papercut-explainer": {"search": ["papercut-explainer", "剪纸风 讲解 skill"], "match": ["papercut-explainer", "0xS4N4TG"]},
+ "wallstreet-explainer": {"search": ["wallstreet-explainer", "华尔街 解读 skill"], "match": ["wallstreet-explainer", "HeyChengC"]},
+ "stickman-video-director": {"search": ["stickman-video-director", "火柴人 视频 skill"], "match": ["stickman-video", "kaomei"]},
+ "lemo-opuscar": {"search": ["lemo-opuscar", "PlotoMe AI 动画", "opuscar"], "match": ["opuscar", "lemomo", "ploto"]},
+ "garden-skills": {"search": ["garden-skills", "motion-showreel skill", "code秘密花园 动画"], "match": ["garden-skills", "motion-showreel"]},
+ "explainroo": {"search": ["explainroo"], "match": ["explainroo"]},
+ "rea-video": {"search": ["rea-video", "rea 逆向 视频 skill", "VIDEO.md 拆解"], "match": ["rea-video", "JuneYaooo", "morluto/rea"]},
+ "reelmimic": {"search": ["reelmimic"], "match": ["reelmimic"]},
+ "hyperframes": {"search": ["hyperframes", "hyperframes 测评", "hyperframes 教程"], "match": ["hyperframes"]},
+ "huashu": {"search": ["huashu-art-motion", "花叔 动画 skill", "huashu-design"], "match": ["huashu"]},
+ "video-talkcraft": {"search": ["video-talkcraft", "talkcraft 口播"], "match": ["talkcraft"]},
+ "video-explainer": {"search": ["petergyang video-explainer"], "match": ["petergyang", "video-explainer"]},
+ "remotion": {"search": ["remotion 测评", "remotion claude 视频", "remotion 知识动画"], "match": ["remotion"]}
+}

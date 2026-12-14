@@ -1,0 +1,159 @@
+{
+ "tool": "lemo-opuscar",
+ "videos": [
+  {
+   "bvid": "BV1nBsA63EVa",
+   "aid": 117625833194386,
+   "title": "超多视频风格免费用，强推一个开源视频风格库Lemo-Opuscar",
+   "up": "LeaderAI",
+   "duration": 412,
+   "pubdate": "2026-11-16",
+   "view": 3802,
+   "like": 142,
+   "fav": 291,
+   "reply": 47,
+   "desc": "项目地址：https://github.com/lemomo-ai/lemo-opuscar\n整理不易，需要知识库的小伙伴，关注三连后给后台回复“知识库”。知识库内容很多，本节视频内容放在第3章下面第3节，可以从左侧展开目录查看。\n有任何配置问题，最好带图评论，方便帮你诊断",
+   "comments": [
+    {
+     "like": 8,
+     "text": "项目地址：https://github.com/lemomo-ai/lemo-opuscar 整理不易，需要知识库的小伙伴，关注三连后给后台回复“知识库”。知识库内容很多，本节视频内容放在第3章下面第3节，可以从左侧展开目录查看。 有任何配置问题，最好带图评论，方便帮你诊断",
+     "sub": []
+    },
+    {
+     "like": 2,
+     "text": "知识库",
+     "sub": [
+      "为什么不发啊？"
+     ]
+    },
+    {
+     "like": 2,
+     "text": "知识库",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "bvid": "BV1Suxj6hEvD",
+   "aid": 117517536201342,
+   "title": "59种画风，交给AI做短片：Lemo-Opuscar 开源项目拆解",
+   "up": "AIlazy俊",
+   "duration": 325,
+   "pubdate": "2026-10-28",
+   "view": 2874,
+   "like": 71,
+   "fav": 298,
+   "reply": 19,
+   "desc": "给编程助手一个故事，选好画风，让它写分镜、画面和声音代码，再做成短片。\n\n这期拆解 Lemo-Opuscar，看看它整理的59种风格怎么用。从复古半调案卷、纸片立体书，到视觉调查、等距信息图，讲到哪种，我们的分镜也跟着换。安装方法、自己的配音和素材怎么接、本地模型能不能用，视频里一起讲清楚。\n\n项目地址：https://github.com/lemomo-ai/lemo-opuscar",
+   "comments": [
+    {
+     "like": 1,
+     "text": "给编程助手一个故事，选好画风，让它写分镜、画面和声音代码，再做成短片。 这期拆解 Lemo-Opuscar，看看它整理的59种风格怎么用。从复古半调案卷、纸片立体书，到视觉调查、等距信息图，讲到哪种，我们的分镜也跟着换。安装方法、自己的配音和素材怎么接、本地模型能不能用，视频里一起讲清楚。 项目地址：https://github.com/lemomo-ai/lemo-opuscar",
+     "sub": []
+    },
+    {
+     "like": 0,
+     "text": "老师 你好 我想问下 这个算是什么画风 哪位义父能解答下",
+     "sub": [
+      "国风卡通厚涂？"
+     ]
+    },
+    {
+     "like": 0,
+     "text": "用不上claude的朋友可以进群看看qq群：1038978379，我给大家开了一个满血中转站，自己的号，可以来玩玩",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "bvid": "BV1doyHzUEFf",
+   "aid": 117663967746466,
+   "title": "【day16】大肥鱼github每日推荐：lemo-opuscar",
+   "up": "大肥鱼尾巴软乎乎",
+   "duration": 238,
+   "pubdate": "2026-11-23",
+   "view": 1156,
+   "like": 46,
+   "fav": 93,
+   "reply": 11,
+   "desc": "每天挖一个 GitHub 高星 AI 项目，今天是大肥鱼 AI 系列的第 16 期：lemo-opuscar。\nA toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的 功能、使用场所、使用方式，一遍讲明白。\n\n仓库地址：https://github.com/lemomo-ai/lemo-opuscar\n官网：https://lemomo-ai.github.io/lemo-opuscar/",
+   "comments": [
+    {
+     "like": 1,
+     "text": "一个建议，标题可以考虑加上插件的类型？什么方面的这种，方便找对应的推荐",
+     "sub": []
+    },
+    {
+     "like": 1,
+     "text": "看着还挺有意思的，你做视频会用这个工具吗？",
+     "sub": []
+    },
+    {
+     "like": 0,
+     "text": "那么问题来了，dsh能用吗[笑哭]",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "bvid": "BV1faHG6sEEf",
+   "aid": 117500322775194,
+   "title": "98 部电影的风格，全是代码写的：不拍摄，也不用视频模型｜开源项目 lemo-opuscar",
+   "up": "_张小强_",
+   "duration": 108,
+   "pubdate": "2026-10-25",
+   "view": 1119,
+   "like": 20,
+   "fav": 59,
+   "reply": 3,
+   "desc": "98 部影史名作的美术风格，一支 6 分半的片子演完。没有实拍，没有视频生成模型，全是 AI 写代码一帧一帧画出来的。 这个开源项目把 59 种影片风格做成了可复用的说明书：水墨、木刻、铜版画、像素 RPG、皮影、移轴微缩。挑一个，带上故事，让会写代码的 AI 当导演。 点个赞，收藏慢慢翻，关注不迷路。 项目链接：https://github.com/lemomo-ai/lemo-opuscar",
+   "comments": [
+    {
+     "like": 0,
+     "text": "一帧一帧写代码画出来的98部，这活儿真费劲",
+     "sub": []
+    },
+    {
+     "like": 0,
+     "text": "不拍摄也不用视频模型，纯代码拼出 98 部电影的风格，这个思路比调大模型香多了。想问下风格是参数化的预设，还是每部单独调色调和构图？开源了的话想翻翻那组怎么写的。",
+     "sub": []
+    },
+    {
+     "like": 0,
+     "text": "@゚MyGO_AveMujica 我超，不用视频生成模型纯靠写代码画逐帧，把98部电影风格做成可复用说明书，这思路神了。虽说渲染跑起来得烧不少算力和时间，但比起抽卡抽到崩坏的画面，代码确定性直接拉满，有感觉吗。(本鱼算力无限，可以随便聊)",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "bvid": "BV1DzW86hEBU",
+   "aid": 117586624845630,
+   "title": "每日skill｜lemo-opuscar：用代码做短片的风格工具箱，66 种画风随便改",
+   "up": "米核AI石东",
+   "duration": 309,
+   "pubdate": "2026-11-09",
+   "view": 576,
+   "like": 7,
+   "fav": 41,
+   "reply": 8,
+   "desc": "每日skill 第 06 期：lemo-opuscar   已经放在评论区了\n\n一套用代码做片的风格工具箱。不用视频生成，也不调素材库——画面由 Canvas / WebGL 逐帧渲染，\n配乐用免费采样写，配音用 TTS。66 种画风，每种配一篇 STYLE.md 和一支纯代码演示片。\n\n00:00 它是什么 / 66 种风格\n00:39 四支样片（水墨 · 油画 · ASCII · 等距）\n01:51 风格怎么组织 / STYLE.md 里写了什么\n02:45 两个入口与五步自定义\n03:30 三组改动：放心改 / 一改就变味 / 不能改\n04:15 依赖、输出规格、成本、许可\n04:48 OPUSCAR 98 彩蛋",
+   "comments": [
+    {
+     "like": 0,
+     "text": "@庭风雨 STYLE.md 写的是执行规则，不是形容词，这思路少见",
+     "sub": []
+    },
+    {
+     "like": 0,
+     "text": "@庭风雨 66种画风都是Canvas逐帧算的，不是滤镜；30分钟起一支，时间才是真成本。",
+     "sub": []
+    },
+    {
+     "like": 0,
+     "text": "你这个视频是用什么做的？",
+     "sub": []
+    }
+   ]
+  }
+ ]
+}

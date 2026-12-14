@@ -126,7 +126,7 @@ def main():
                  "下面每类列出 S、A、B 级；C 级和全部字段见 [`data/repos.csv`](data/repos.csv)。\n")
     lines.append(f"**{len(rows)}** repos: {counts['S']} S, {counts['A']} A, {counts['B']} B, {counts['C']} C. "
                  "Each section lists S, A and B; every repo and field is in `data/repos.csv`.\n")
-    lines.append("图例：📱 支持竖屏 · 🀄 支持中文 · 💰 必须付费 · ⚠️ 不可商用 · 🧪 通过第三方实测 · 📺 有 B 站视频介绍 · 👀 我们看过样片\n")
+    lines.append("图例：📱 支持竖屏 · 🀄 支持中文 · 💰 必须付费 · ⚠️ 不可商用 · 🧪 通过第三方实测 · 📺 有 B 站视频介绍 · 👀 看过样片抽帧，部分参考了用户评价\n")
     for cat in CATS:
         rs = [r for r in rows if r["category"] == cat and r["grade"] != "C"]
         if not rs:

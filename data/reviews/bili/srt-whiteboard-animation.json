@@ -1,0 +1,61 @@
+{
+ "tool": "srt-whiteboard-animation",
+ "videos": [
+  {
+   "bvid": "BV1p14G65EKt",
+   "aid": 117552298593316,
+   "title": "又一个神级技能，字幕丢进去，AI自动生成手绘动画视频｜srt-whiteboard-animation 技能使用的完整教程",
+   "up": "超级勇气美少女",
+   "duration": 418,
+   "pubdate": "2026-11-03",
+   "view": 829,
+   "like": 14,
+   "fav": 63,
+   "reply": 6,
+   "desc": "又一个神级技能，字幕丢进去，AI自动生成手绘动画视频｜srt-whiteboard-animation 技能使用的完整教程。",
+   "comments": [
+    {
+     "like": 0,
+     "text": "好想学up这种，搭建任务工作流，完成相应任务，然后写提示词的技能，不知道咋学。感觉觉AI没有入门[大哭][大哭][大哭]",
+     "sub": [
+      "多接触一段时间，多用了见多了自然就会了，加油"
+     ]
+    },
+    {
+     "like": 0,
+     "text": "26 分钟才出成片，画笔上原作者的水印还没清干净——敢把这两处瑕疵留在教程里，比只喊「一键生成」的实在。分镜、线稿、标注每一步都要你点头。@文明人121",
+     "sub": [
+      "我只能是如实该技能的最终展示效果，这个效果不好只能说模型还不太行[doge]"
+     ]
+    },
+    {
+     "like": 0,
+     "text": "有飞书教程文档吗",
+     "sub": [
+      "https://my.feishu.cn/docx/CDhUdlXZzo9JfmxTjPYcgPBp65d"
+     ]
+    }
+   ]
+  },
+  {
+   "bvid": "BV1kFYL6PEQA",
+   "aid": 117249604061760,
+   "title": "字幕变白板动画｜口播稿件创作",
+   "up": "DX2800",
+   "duration": 182,
+   "pubdate": "2026-09-11",
+   "view": 58,
+   "like": 5,
+   "fav": 4,
+   "reply": 1,
+   "desc": "SRT 字幕丢进去，出来一支笔现场画的白板动画 🖊️\n\n开源 · MIT 可商用 · 不靠 AI 渲染 · 无需显卡\n有口播稿/剧本的创作者，花 3 分钟看值不值得用。\n\n#白板动画 #手绘动画 #开源工具 #口播稿 #`geeklee/srt-whiteboard-animation`",
+   "comments": [
+    {
+     "like": 0,
+     "text": "主播这个视频也有Ai协助吧。左上角关键信息图示 应该不是手动？",
+     "sub": []
+    }
+   ]
+  }
+ ]
+}

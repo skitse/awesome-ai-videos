@@ -1,0 +1,165 @@
+{
+ "tool": "huashu",
+ "videos": [
+  {
+   "bvid": "BV1QQEN6mEgH",
+   "aid": 116693338756874,
+   "title": "我逆向了Claude Design！一句话帮你生成任何出色设计，开源后狂揽GitHub 1.6万+stars！【B站AI创造公开赛】",
+   "up": "花叔v",
+   "duration": 974,
+   "pubdate": "2026-06-07",
+   "view": 155392,
+   "like": 6470,
+   "fav": 13203,
+   "reply": 250,
+   "desc": "Anthropic的Claude Design很惊艳,但要订阅、还费额度。我干脆把它的工作原理逆向出来,做成一个装在Claude Code里的开源skill：huashu-design,现在GitHub已经16000多star,MIT协议,个人商用都免费。这期我现场跑了四个真实任务:一句话做可演讲的PPT、投喂一张照片生成我的个人网站、做能点的iOS原型、再做一支产品宣传动画,全程没打开任何设计软件。\n\nGitHub开源:https://github.com/alchaincyf/huashu-design\n\n支持 Claude Code / Cursor / Codex / Trae / 龙虾 / Hermes 等任意 coding agent,\n装完跟你的 agent 说句话就行。\n\n相关:女娲.skill(21k star)https://github.com/alchaincyf/nuwa-skill\n\n时间戳：\n00:00 我把Claude Design逆向成了开源skill\n03:09 实测① 一句话做PPT(可导出可编辑PPTX/PDF)\n06:39 实测② 投喂一张照片,生成我的个人网站\n10:43 实测③ 一句话做可点击的iOS原型\n12:47 实测④ 一句话做产品宣传动画\n15:46 怎么安装(一句话装进任意agent)",
+   "comments": [
+    {
+     "like": 311,
+     "text": "既然有人关心和Open Design的关系，我来说一下。 我的Huashu Design是4月20号开源发布的，Open Design是4月28号。以及下图是Open Design项目的创始人在X上自己提到的借鉴部分Huashu design思路的说明。",
+     "sub": [
+      "这🪜干哪去了都",
+      "回复 @沐云mvyvn : 包含和被包含的关系，opendesign集成了非常多的设计类的skill，其中就包括up的skill，并且在此之上还封装了一些功能。",
+      "opendesign 好用还是这个 skill 好用"
+     ]
+    },
+    {
+     "like": 182,
+     "text": "现在github的star和短视频点赞量的含金量没区别了[笑哭][笑哭]，改把真正的高技术项目做分流了",
+     "sub": [
+      "true",
+      "之前百星就算高质量项目了，现在是流量大赛[笑哭]一个莫名其妙的项目能1.6wstar",
+      "回复 @梁Yuuvu :深有感触"
+     ]
+    },
+    {
+     "like": 82,
+     "text": "视频还没看完，装完立马跑了一个，设计的是苹果手机APP，感谢花叔 [支持]",
+     "sub": [
+      "这不是up吐槽的风格吗[笑哭]",
+      "回复 @就离谱z_o : 确实是，哈哈",
+      "以后设计UI得加上一个，可选调色的选项设置，用户想怎么设置，怎么设"
+     ]
+    }
+   ]
+  },
+  {
+   "bvid": "BV12HRLBREeV",
+   "aid": 116502195869000,
+   "title": "体验开源PPT Skills - 歸藏 PPT Skill, 花叔 Huashu Design",
+   "up": "五里墩茶社",
+   "duration": 794,
+   "pubdate": "2026-05-02",
+   "view": 24702,
+   "like": 376,
+   "fav": 1195,
+   "reply": 61,
+   "desc": "一个key用全球大模型🔴 https://DMXAPI.cn 🚀 国内直连OpenAI、Claude、Gemini,💰￥1元起充!\n\n加入我的知识星球:https://t.zsxq.com/W5Oj7\n\nPPT Skills 是日常工作中最常用的 Agent Skills 之一。开源圈内也有许多优秀项目。今天体验：\n- 歸藏大师的电子杂志风的 PPT Skill\n- 花叔的不仅仅是 PPT 制作的 Huashu Design Skill\n\n歸藏：https://github.com/op7418/guizang-ppt-skill\n花叔：https://github.com/alchaincyf/huashu-design",
+   "comments": [
+    {
+     "like": 32,
+     "text": "这种文字图形化和杂志风格ppt skill，和另一个ppt skill项目的风格高度雷同，该项目发布于4月15日，而归藏和花叔的skill发布于4月19日，和4月23日.............真的不好评价 大家感兴趣的话多多支持原作者吧：https://github.com/lewislulu/html-ppt-skill",
+     "sub": [
+      "其他的不知道。花叔的是Claude design被反向解析还是源码泄露后，直接改的Claude design啊。要抄也是抄Claude design啊",
+      "https://github.com/eluckydog/ppt-scene-graph/ 这才是生产力[doge]",
+      "回复 @瞎霞shrimp遐夏 : 你确定你说的这个东西和这个ppt skill是一回事么"
+     ]
+    },
+    {
+     "like": 28,
+     "text": "ppt-master",
+     "sub": [
+      "正解",
+      "大家都说ppt master很强，可我用起来感觉还不如豆包是什么原因[笑哭]",
+      "直接生成可编辑我觉得效果都一般，不如先生成图片再去识别成部分可编辑"
+     ]
+    },
+    {
+     "like": 20,
+     "text": "这些skill做的ppt没法用一点[辣眼睛]",
+     "sub": [
+      "回复 @Sarracen1a :我的很慢，在什么中用，用的啥模型？",
+      "各种skills，最后发现扣子好用一点",
+      "ppt-master我感觉基本可以用了"
+     ]
+    }
+   ]
+  },
+  {
+   "bvid": "BV1ra7k6AEct",
+   "aid": 116697063297382,
+   "title": "开源版 Claude Design！一句话AI自动生成可交互网页 + PPT 原型 | Huashu Design",
+   "up": "AI-GitHub",
+   "duration": 91,
+   "pubdate": "2026-06-05",
+   "view": 3683,
+   "like": 100,
+   "fav": 291,
+   "reply": 2,
+   "desc": "AI开源项目知识库：https://qyxznlkmwx.feishu.cn/wiki/BwWIwsCOuiMWGmkUzNHcKLvPnPh\n知识库内可以扫码进入官方社群，免费无广，欢迎进群交流哦~",
+   "comments": [
+    {
+     "like": 1,
+     "text": "很赞诶",
+     "sub": []
+    },
+    {
+     "like": 0,
+     "text": "开源版 Claude Design来啦，求一键三连支持一下哦~[星星眼] 开源地址可查看项目文章：https://www.bilibili.com/opus/1199163347313885187",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "bvid": "BV1oBoxBrEAZ",
+   "aid": 116449381258441,
+   "title": "GitHub热门项目推荐： Huashu Design，开源版Claude Design，让你的agent 变身顶级设计师！",
+   "up": "和老曹一起玩AI",
+   "duration": 50,
+   "pubdate": "2026-04-23",
+   "view": 1204,
+   "like": 27,
+   "fav": 67,
+   "reply": 0,
+   "desc": "Huashu Design 是一个专为 AI 智能体设计的 HTML 原生设计工具集，旨在通过简单的指令快速生成高保真设计。该项目支持创建 交互式 App 原型、动态幻灯片 以及 高清产品动画，并能直接导出为 MP4 或可编辑的 PPTX 文件。它内置了 20 种设计哲学 与 5 维评审系统，通过严格的 品牌资产协议 确保视觉产出的专业性与一致性。作为一种 Agent-agnostic 的技能插件，它让开发者无需打开图形界面即可完成大厂水准的视觉交付。该工具由开发者 花生 发起，个人使用免费，但 企业商用需获得授权。",
+   "comments": []
+  },
+  {
+   "bvid": "BV14dp86dEhE",
+   "aid": 117412242392749,
+   "title": "让 AI 从零复刻 5 分钟动画：huashu-art-motion 效果对比",
+   "up": "code炀",
+   "duration": 304,
+   "pubdate": "2026-10-10",
+   "view": 1185,
+   "like": 12,
+   "fav": 42,
+   "reply": 7,
+   "desc": "这是一支 huashu-art-motion skill 的动画复刻效果演示。\n\n左侧：本次提供的原始动画片段。\n右侧：以原片为参考，从零重新编写绘图、运动与镜头后生成的动画。\n\n没有导入旧复刻工程的代码、素材、矢量轮廓或时间轴。人物、建筑、齿轮、图表与纸张均重新绘制；声音沿用原片，没有重新配音。\n\n本片包含 4 秒片头与 5 分钟同步对比。造型、字形、运动密度和部分转场时刻为近似重建，展示实际效果，不是逐像素还原。\n\nSkill 项目：https://github.com/alchaincyf/huashu-art-motion",
+   "comments": [
+    {
+     "like": 1,
+     "text": "请问复刻后能直接做出同样风格的其他主题的动画吗?",
+     "sub": [
+      "回复 @code炀 : 风格无法固定？ 那无法应用啊",
+      "还在试着固定这种风格和模式"
+     ]
+    },
+    {
+     "like": 0,
+     "text": "up主 我想知道这个原始视频的作者是谁啊",
+     "sub": [
+      "《经济机器是怎么运行的》长桥出的，截取的开头5分钟"
+     ]
+    },
+    {
+     "like": 0,
+     "text": "左右分别用的是什么模型呢？",
+     "sub": [
+      "左边是原视频"
+     ]
+    }
+   ]
+  }
+ ]
+}

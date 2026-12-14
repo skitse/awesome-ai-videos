@@ -1,0 +1,17 @@
+vincentsch/explainroo
+wshuyi/remotion-video-skill
+vibe-motion/skills
+remotion-dev/skills
+Barty-Bart/motion-graphics
+digitalsamba/claude-code-video-toolkit
+diffusionstudio/lottie
+hypit-ai/hypit
+iart-ai/motion-skills
+charlie947/motion-graphics-skills
+howseen-ai/claude-motion-design
+feitangyuan/onetake
+calesthio/OpenMontage
+op7418/guizang-product-video-skill
+echris6/motion-video-kit
+heygen-com/hyperframes
+OpenMontageInc/OpenMontage

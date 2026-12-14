@@ -1,0 +1,579 @@
+repo	stars	pushed	license	lang	desc
+anthropics/claude-code	159201	2026-12-13		TypeScript	Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows 
+harry0703/MoneyPrinterTurbo	149082	2026-12-13	MIT	Python	利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
+tt-a1i/archify	109809	2026-12-14	Apache-2.0	JavaScript	Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso
+heygen-com/hyperframes	102253	2026-12-14	Apache-2.0	TypeScript	Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+3b1b/manim	97717	2026-09-09	MIT	Python	Animation engine for explanatory math videos
+OpenMontageInc/OpenMontage	87458	2026-12-11	AGPL-3.0	Python	World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video produc
+remotion-dev/remotion	79364	2026-12-13	NOASSERTION	TypeScript	🎥 Make videos programmatically with React
+MisterBooo/LeetCodeAnimation	76707	2026-06-12		Java	Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路,完整单步/回看/变速/语音讲解在 algomooc.com）
+ManimCommunity/manim	44020	2026-12-13	MIT	Python	A community-maintained Python framework for creating mathematical animations. 
+Anil-matcha/Open-Generative-AI	38862	2026-12-14	MIT	JavaScript	Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.
+webadderallorg/Recordly	38399	2026-12-13	AGPL-3.0	TypeScript	Create polished demo videos without editing skills. Mac/Windows/Linux
+pmndrs/react-three-fiber	34357	2026-12-08	MIT	TypeScript	🇨🇭 A React renderer for Three.js
+hypit-ai/hypit	33245	2026-12-13	NOASSERTION	TypeScript	Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.
+browser-use/video-use	32329	2026-10-08	MIT	Python	Edit videos with coding agents
+alchaincyf/huashu-design	32235	2026-12-10	MIT	HTML	Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & a
+greensock/GSAP	32232	2026-11-04		JavaScript	GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.
+ATH-MaaS/Pixelle-Video	30900	2026-06-14	Apache-2.0	Python	🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine
+lemomo-ai/lemo-opuscar	29512	2026-11-26	NOASSERTION	JavaScript	A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Le
+Vincentwei1021/video-shotcraft	26931	2026-12-14	Apache-2.0	TypeScript	AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) 
+motion-canvas/motion-canvas	20964	2026-07-02	MIT	TypeScript	Visualize Your Ideas With Code
+nexu-io/openmotion	19845	2026-12-14	Apache-2.0	TypeScript	The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A fu
+JuneYaooo/rea-video	18907	2026-12-14	Apache-2.0	Python	Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
+yihui-dev/awesome-opus5-5-videos	17777	2026-10-13	MIT		A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.
+konvajs/konva	15143	2026-12-09	NOASSERTION	TypeScript	Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.
+waooAI/waoowaoo	15098	2026-09-21	NOASSERTION	TypeScript	首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. From shorts to live-action with Hollywood-standard workflows.
+palmier-io/palmier-pro	14855	2026-12-12	GPL-3.0	Swift	macOS video editor built for AI
+HKUDS/ViMax	13444	2026-12-13	MIT	Python	ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)
+linyqh/NarratoAI	12095	2026-10-24	MIT	Python	利用 AI 大模型，一键解说并剪辑视频
+kaomei/stickman-video-director	11643	2026-12-14	MIT	Python	AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).
+3b1b/videos	11610	2026-11-10	NOASSERTION	Python	Code for the manim-generated scenes used in 3blue1brown videos
+basketikun/infinite-canvas	11191	2026-12-10	MIT	TypeScript	面向 AI 创作的开源无限画布工作台，集成 AI 生图、参考图编辑、视频生成、Agent 智能助手、画布编排、对话创作、提示词库与素材管理等能力，支持可视化创作流程与多 Agent 协同工作。兼容 OpenAI 接口生态，支持 chatgpt2api、grok2api、flow2api、newapi 等渠道接入。
+remotion-dev/skills	9294	2026-12-07		TypeScript	Agent Skills
+PurpleDoubleD/locally-uncensored	8738	2026-12-13	AGPL-3.0	TypeScript	The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
+alchaincyf/huashu-art-motion	8670	2026-12-11	MIT	JavaScript	艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。
+RayVentura/ShortGPT	8262	2025-02-10	MIT	Python	🚀🎬 ShortGPT - Experimental AI framework for youtube shorts / tiktok channel automation
+GetStream/Agents	8241	2026-12-14	Apache-2.0	Go	Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. So
+nadermx/backgroundremover	8217	2026-07-10	MIT	Python	Background Remover lets you Remove Background from images and video using AI with a simple command line interface that is free and open source.
+ArcReel/ArcReel	7591	2026-12-14	AGPL-3.0	Python	AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production
+dmtrKovalenko/fframes	7071	2026-12-12	MIT	Rust	programmatic video rendering framework that is actually fast
+wiltodelta/remove-ai-watermarks	6766	2026-12-14	Apache-2.0	Python	Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for SynthID, C2PA, and other 
+YILS-LIN/short-video-factory	6469	2026-12-14	AGPL-3.0	TypeScript	一键生成产品营销与泛内容短视频，AI批量自动剪辑，高颜值跨平台桌面端工具 One click generation of product marketing and general content short videos, AI batch automatic cliping, beautiful cross platform desktop tool
+shinyobjectz/raea	6332	2026-12-14	NOASSERTION	TypeScript	Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
+darkzOGx/youtube-automation-agent	5626	2026-12-11	MIT	JavaScript	🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval,
+AgnesAI-Labs/AgnesAI-Models	5350	2026-08-18			Official Agnes AI gateway and model catalog for OpenAI-compatible text, image, video, and agent workflows.
+GuanYixuan/pyJianYingDraft	5265	2026-10-14	Apache-2.0	Python	轻量、灵活、易上手的Python剪映草稿生成及导出工具，构建全自动化视频剪辑/混剪流水线。本项目的CapCut版本正于 https://github.com/GuanYixuan/pyCapCut 内开发
+scenario-labs/skills	5075	2026-12-13	MIT	Python	Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus e
+nexu-io/html-video	5024	2026-11-17	Apache-2.0	HTML	Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. An
+hao-ai-lab/FastVideo	4890	2026-12-09	Apache-2.0	Python	A unified inference and post-training framework for accelerated video generation.
+Vincentwei1021/mg-styles-15	4865	2026-12-14	MIT	Python	15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films, copy the prompts, read the full source.
+midrender/revideo	4277	2026-07-15	MIT	TypeScript	Create Videos with Code
+mexicat/pdoom-video	4131	2026-10-05	MIT	TypeScript	Code-rendered music video for "I'm Upping My P(doom)"
+zhuyansen/awesome-claude-video-skills	3832	2026-12-13	NOASSERTION		Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.
+FireRedTeam/FireRed-OpenStoryline	3816	2026-07-31	Apache-2.0	Python	FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into intention-driven directing through natural language interaction, LLM-powered planning, and precise tool orchestra
+bangtutorial/bang-motion	3757	2026-09-15	MIT	HTML	Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Co
+alchaincyf/huashu-motion	3663	2026-12-10	MIT	JavaScript	让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.
+JohnHeibel/ClaudeAnimationBase	3655	2026-09-24	MIT	JavaScript	A starter kit for animating hand-painted cartoons with Claude: p5.js + p5.brush, the Clawd character, 31 acted emotions and a guide for the model
+0xsline/OpenChatCut	3608	2026-12-13	AGPL-3.0	TypeScript	Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.
+nateherkai/herk-edit-kit	3571	2026-10-14	NOASSERTION	HTML	Herk Edit Kit by Nate Herk: edit videos, reels, and YouTube Shorts with Codex or Claude Code. 15 skills, transcript-driven cuts, storytelling, 406 motion-graphics cards, and HyperFrames templates.
+helblazer811/ManimML	3531	2024-06-22	MIT	Python	ManimML is a project focused on providing animations and visualizations of common machine learning concepts with the Manim Community Library.
+wendy7756/AI-Video-Transcriber	3472	2026-11-11	Apache-2.0	Python	 Transcribe and summarize videos and podcasts using AI. Open-source, multi-platform, and supports multiple languages.
+Agentchengfeng/chengfeng-videocut-skills	3319	2026-10-10	Apache-2.0	JavaScript	用 Claude Code Skills 做的视频剪辑 Agent
+HarleyCoops/Math-To-Manim	3238	2026-12-13	MIT	Python	Create Epic Math and Physics Animations & Study Notes From Text and Images.
+cclank/lanshu-create-ai-presenter-video	3132	2026-11-26	MIT	HTML	Provider-neutral Codex Skill for producing verified AI presenter videos from a script and an authorized presenter image.
+alexgreensh/anidoodle	3129	2026-12-07	Apache-2.0	TypeScript	Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.
+JohnHeibel/PDoomVideo	3097	2026-09-25		JavaScript	Source code for the Claude Opus 5.5 music video for I'm Upping My P(doom)
+iart-ai/motion-skills	3061	2026-12-09	MIT	JavaScript	56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.a
+digitalsamba/agent-video-toolkit	3030	2026-12-12	MIT	Python	Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents
+paulpacifico/shutter-encoder	2979	2026-12-07	GPL-3.0	Java	A professional video compression tool accessible to all, mostly based on FFmpeg.
+cth9191/animate	2962	2026-10-05	MIT	JavaScript	Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (bea
+Vincentwei1021/video-talkcraft	2830	2026-12-14	NOASSERTION	HTML	Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remo
+nolangz/pixel2motion	2798	2026-12-10	MIT	Python	AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and motion QA evidence.
+vibe-motion/skills	2767	2026-11-11		HTML	agent skills for vibe motion
+artemnovitckii/claude-animation-skills	2668	2026-12-14	MIT	HTML	Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.
+voyager-so/vork	2641	2026-12-10	NOASSERTION	Rust	3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.
+gnipbao/story-to-handdrawn-video	2615	2026-09-22	MIT	HTML	Agent skill: convert Chinese story copy or ordered images into a hand-drawn diary-comic animation (silent MP4 picture track).
+leemysw/yovoice	2551	2026-12-14	Apache-2.0	TypeScript	Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees.
+showlab/Code2Video	2535	2026-11-17	MIT	Python	[ICML 2026] Video generation via code
+zebbern/no-cost-ai	2487	2026-09-21	MIT		80+ free AI services for chat, image, video, voice & APIs (may sometimes include access to lead gen ai models for free)
+ddcat-ai/open-ai-canvas	2281	2026-12-11	MIT	TypeScript	【影策】立志做好一个能让 个人OPC/团队/企业 放心并且免费的企业级画布系统，面向 AI 影视创作的开源无限画布工作台，集成多模态生成、分镜编排、素材管理与 Agent 工作流。
+MiniMax-AI/cli	2279	2026-12-04		TypeScript	Generate text, images, video, speech, and music by MiniMax.
+ffroliva/gflow-cli	2217	2026-12-13	MIT	Python	gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the ter
+Tejashmakwana/motionmaxxing	2214	2026-10-06	Apache-2.0	JavaScript	Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer.
+Remocn/remocn	2188	2026-12-06	MIT	TypeScript	Production-ready animations, transitions, backgrounds, and scenes for Remotion
+edenfunf/reelmimic	2078	2026-11-21	MIT	JavaScript	Open-source AI video style cloning for 2D animation. Give it a reference video or YouTube link; Claude Code or Codex agents rebuild its pacing, shots and transitions as a new original animation.
+HeyChengC/vibe-knowledge-film	1970	2026-12-02	NOASSERTION	JavaScript	抖音爆款Vibe知识大赏知识短片skill，深度拆解爆款视频，复刻画风，导演分镜表，自动配音效，一键出片
+HITsz-TMG/VideoClaw	1941	2026-08-26	MIT	Python	🚀 AI 全自动化视频生成员工 | Your First AIGC Coworker. Chat an Idea. Get a Film. 🦞
+Moh4696/cinematic-skill	1866	2026-11-09	MIT	Python	Agent skill for narrated cinematic films built entirely from code.
+openvideodev/react-video-editor	1854	2026-06-30	NOASSERTION	TypeScript	Online react video editor using remotion. Capcut and canva clone.
+Leonxlnx/cinetic	1849	2026-12-14	MIT	TypeScript	Cinematic launch films and motion design from code, directed by your coding agent.
+HaD0Yun/CozyClay	1835	2026-12-14	AGPL-3.0	JavaScript	Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.
+MengTo/kage	1826	2026-08-09		HTML	An interactive five-chapter night walk through a Kyoto mountain temple, rendered live in Three.js.
+Barty-Bart/motion-graphics	1811	2026-10-13	NOASSERTION	HTML	Motion-graphics skills for Claude Code and Codex.
+haidrrrry/claude-remotion-skill	1802	2026-12-08	MIT	TypeScript	Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound desi
+Agents365-ai/video-podcast-maker	1750	2026-12-13	MIT	Python	Agent skill that turns a topic into a narrated explainer video.
+869413421/ai-moive-studio	1690	2026-12-09	Apache-2.0	Python	自然语言驱动的无限画布工作流 Agent，让 AI 视频创作第一次真正变成可编辑的工作流。 AICON 面向创作者，提供从剧本拆解、分镜生成、素材生成、视频合成到内容分发的一整套能力。 不是只给你一个输入框，而是让你用自然语言和无限画布一起驱动创作，把文本、图片、视频节点组织成完整链路，真正把“从灵感到 成片”放进一个系统里完成。
+vincentsch/explainroo	1649	2026-11-30	MIT	JavaScript	Explainer videos and product demos made by your AI agent. Free and open source: a local voice (Kokoro), word timing (Whisper) and a canvas renderer turn a script into a narrated MP4.
+byjlw/video-analyzer	1632	2026-04-19	Apache-2.0	Python	Analyze videos using LLMs, Computer Vision and Automatic Speech Recognition
+Picsart-AI-Research/StreamingT2V	1627	2025-03-27		Python	[CVPR 2025] StreamingT2V: Consistent, Dynamic, and Extendable Long Video Generation from Text
+MiniMax-AI/MiniMax-MCP	1619	2026-11-10	MIT	Python	Official MiniMax Model Context Protocol (MCP) server that enables interaction with powerful Text to Speech, image generation and video generation APIs.
+video-db/Director	1607	2026-12-10	MIT	Python	AI video agents framework for next-gen video interactions and workflows.
+pireel/pireel	1579	2026-12-10	AGPL-3.0	TypeScript	Open-source AI video editor: captions, cuts, B-roll, export to Premiere and DaVinci. Drive it from any AI agent over MCP. A CapCut and ChatCut alternative.
+HeyChengC/wallstreet-explainer	1553	2026-12-12	NOASSERTION	JavaScript	华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。
+echris6/motion-video-kit	1521	2026-10-14	MIT	Python	Claude Code skill kit for premium AI-assisted business videos: independent critic loop, motion principles from 28 launch films, quality bar, sound design, business offers, Three.js patterns, scripts
+blixvip/NullMotion	1457	2026-11-17	MIT	HTML	Play a finished motion-graphics ad in sync with the rough drafts it grew from, and export the breakdown as MP4.
+adithya-s-k/manim_skill	1440	2026-01-23	MIT	Python	Agent skills for Manim to create 3Blue1Brown style animations.
+joeseesun/opus-video-prompts	1421	2026-09-27			Claude Opus 5.5 用代码生成视频：全网案例与可直接复制的提示词 | Copy-ready prompts & 54 cases of Opus 5.5 code-rendered videos
+threerocks/sweety-handdraw-video	1386	2026-11-11	MIT	Python	从主题或文章制作完整手绘讲解视频：按部位描线、逐字书写、VoiceStudio 配音、五项内置制作依赖。
+GTAI-1/flow-mcp	1355	2026-12-09		TypeScript	Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension.
+remotion-dev/github-unwrapped	1347	2026-12-08		TypeScript	Your coding year in review
+jianjieyiban/JJYB_AI_VideoAutoCut	1344	2026-11-29	NOASSERTION	HTML	JJYB_AI 智剪 - 智能视频自动剪辑与AI解说工具（离线TTS、原创解说、混剪、AI配音）
+remotion-dev/github-unwrapped-2022	1320	2023-04-04		TypeScript	Your coding year in review #GitHubUnwrapped
+eternityspring/reelbench-skills	1284	2026-11-09	Apache-2.0	JavaScript	Learning notes and tooling skills for AI video - AI 视频相关的学习与工具 skill
+rohitg00/awesome-claude-design	1282	2026-04-23	MIT		Claude Design DESIGN.md prompts by aesthetic family, remix recipes, skills, video teardowns, X signal, honest community takes.
+cai-hust/manim-tutorial-CN	1243	2020-07-24			manim中文入门教程
+motion-canvas/examples	1184	2024-03-21	MIT	JavaScript	A set of examples for Motion Canvas
+andyhuo520/vibe-knowledge	1176	2026-10-28	MIT	JavaScript	Vibe 知识大赏：一个知识点 → 一条有旁白、每句有出处的精品知识短片（Claude Code skill · 44 套风格 · 代码逐帧成片）
+remotion-dev/trailer	1168	2024-03-18		TypeScript	The promo video for Remotion
+rhymes-ai/Allegro	1140	2025-02-07	Apache-2.0	Python	Allegro is a powerful text-to-video model that generates high-quality videos up to 6 seconds at 15 FPS and 720p resolution from simple text input. 
+athemeroy/awesome-claude-5-5-videos	1123	2026-11-16	CC-BY-4.0	Python	Source-linked Claude 5.5 video workflows: Opus and Sonnet demos, separately labeled next-Fable testing reports, prompts, tools and production evidence.
+feicaiclub/video-spec-builder	1101	2026-05-18	MIT	JavaScript	video-spec-builder —— 把我想做个视频逼成一份精确到秒的分镜脚本 video-spec.md,交给 HyperFrames 渲染。一条命令装到 Claude Code / Cursor / Codex:npx skills add feicaiclub/video-spec-builder
+cclank/lanshu-animated-architecture-diagram	1079	2026-09-03	MIT	Python	Premium hand-drawn animated architecture diagram Codex skill
+fourzkw/dsh-drawai	1072	2026-12-13	NOASSERTION	JavaScript	🎨 DeepSeek Harness 的 AI 原生视觉创作工作台。与 AI 在同一份可编辑工程中绘图、制作 MG 动画、剪辑视频，支持 SVG、PNG、MP4 和剪映草稿导出。
+MartinDelophy/ai-video-editor	1059	2026-12-13	MIT	JavaScript	Open-source, local-first video editor where creators and AI agents edit the same real timeline.
+hetpatel-11/Adobe_Premiere_Pro_MCP	1048	2026-11-28	MIT	TypeScript	Adobe Premiere Pro MCP. Tools for AI-driven video editing via MCP, for Codex, Claude, and other MCP clients.
+GVCLab/CutClaw	1029	2026-04-17		Python	Agentic Hours-Long Video Editing via Music Synchronization
+nexu-io/codex-slides	1019	2026-07-21	MIT	TypeScript	🎨 Open-source AI slide studio inside Codex: image-native decks, every slide a full visual canvas. ⚡ 10+ high-quality slides in ~4–5 minutes — Fast mode renders every page in parallel. 🔍 Watch the whol
+charlie947/motion-graphics-skills	1016	2026-10-11	MIT	Shell	13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.
+jeertmans/manim-slides	1016	2026-12-07	MIT	Python	Tool for live presentations using manim
+op7418/guizang-product-video-skill	1006	2026-10-09	AGPL-3.0	Python	归藏 product video skill：复用真实产品组件和设计语言，用代码制作软件更新宣传片。包含分镜文案、原创配乐、动作音效与视频渲染，支持 Claude Code 和 Codex。
+howseen-ai/claude-motion-design	953	2026-10-04	MIT	Python	A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license.
+marcelo-earth/generative-manim	951	2026-09-17	Apache-2.0	Python	🎨 GPT for video generation ⚡️
+myccarl/ai-shortVideo-pipeline	913	2026-12-13	MIT	Python	End-to-end AI short-video production pipeline. FastAPI orchestration + Spring Boot gateway with multi-model failover, circuit breaker, metering, and full-stack observability. AI quality gating: prompt
+Anil-matcha/awesome-generative-ai-apps	897	2026-10-22	MIT	JavaScript	50+ open-source generative AI apps you can clone, deploy, and monetize — image generators, video tools, virtual try-ons, AI SaaS templates, and platform integrations. One-click Vercel deploy on every 
+ythx-101/live-panel-skill	886	2026-11-12	MIT	JavaScript	Agent skill + renderer: turn one JSON config (or an Excalidraw file) into an animated architecture diagram — terminal-style live panel or pastel infographic — as mp4 or a looping web page. 动态架构图 / age
+ColinGPT9/clips-studio	867	2026-12-13	Apache-2.0	Python	Clips Kitty: Free open-source AI video clipper & editor (based on Concat, HyperFrames effects). Local Opus Clip alternative (also Klap & Vizard) that turns Twitch, Kick & YouTube streams (GTA 6 too) i
+ersinkoc/AI-Video-Factory	867	2026-11-29	MIT	TypeScript	AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review; a Studio keeps the human in charge.
+ThinkFlowLab/OpenDirector	863	2026-12-14	Apache-2.0	Python	Build an easy-to-use workflow for the next generation of video creation with agent
+petergyang/video-explainer	851	2026-11-25	MIT	Python	Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style
+cartesiancs/cartcut	845	2026-12-09	MIT	TypeScript	Video Editor for AI agents, built on the belief that open source can beat commercial tools
+pexoai/pexo-skills	843	2026-12-01	MIT	Shell	A collection of open-source Agent Skills for content creation — images, audio, and video.
+malhotra5/Manim-Tutorial	833	2024-10-03		Python	A tutorial for manim, a mathematical animation engine made by 3b1b
+JamesDimachkie/make-the-film	830	2026-12-06	Apache-2.0		Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief
+xiejunjie524/handdraw-story-video	825	2026-07-23	MIT	Python	Turn hand-drawn story illustrations into 35–45 second line-reveal and gradual-coloring videos with HyperFrames.
+AgriciDaniel/claude-shorts	825	2026-07-11	MIT	Python	Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping
+ChenShuo2004/cs-board	819	2026-12-09	MIT	Python	将参考声音和中文文案自动生成白板动画视频的本地 AI 工具。
+langchain-ai/design-agent	818	2026-12-13	Apache-2.0	JavaScript	Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built on Deep Agents.
+masonmosen/muse-video-prompt-skill	816	2026-12-02	MIT	Python	Prompt engineering workflow skill for Muse built-in video generation (Muse Video): six-part prompt templates → generation → multi-segment stitching → frame verification. Muse 内置视频提示词实战：写提示词 → 生成 → 拼长片
+lumtekvn/lumreels	792	2026-12-13	MIT	JavaScript	Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, C
+staryone/motlab	784	2026-12-13	Apache-2.0	JavaScript	Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your references.
+mohyware/clip-js	777	2026-08-03	MIT	TypeScript	online video editor built with nextjs, remotion and ffmpeg (web assembly port) for render.
+heygen-com/hyperframes-launches	770	2026-10-04	Apache-2.0	HTML	Open-source HyperFrames compositions behind HeyGen's product launch videos.
+blotato/contentskills	762	2026-12-14	MIT	JavaScript	Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency &
+Pluviobyte/video-production-skills	735	2026-12-11		Python	Reusable AI video production skills library for creation, recreation, motion design, openers, and QA.
+openstory-so/openstory	732	2026-12-13	MIT	TypeScript	Open-source AI-powered video sequence platform built with TanStack Start
+louisedesadeleer/clipify	727	2026-12-04	MIT	Python	Claude Code skill: turn long videos into social-ready clips. Auto-find funny moments, cut, reframe to 9:16 with face-tracking, and burn opus-style captions.
+blixvip/MotionClone	724	2026-11-17	MIT	Python	Rebuild a reference video as an editable HyperFrames project, compare the match against the original, and export an MP4.
+GTKottman/mortiflix-oss	721	2026-11-06	AGPL-3.0	JavaScript	A motion design studio on your own machine: Claude makes the video step by step, you approve every stage. Bring your own Claude Code or API key.
+fahniazz/claude-shorts-skills	695	2026-12-11	MIT	TypeScript	Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story
+zenstory-ai/video-recap-skills	692	2026-11-27	MIT	Python	AI 视频解说 Agent 技能包：自动切镜、看画面写解说词、配音混音合成成片，可导出剪映/CapCut 草稿，无需 GPU ｜ Agent skills for narrated video recaps & CapCut drafts
+Lanqiao-Luca/ai-video-marker	686	2026-12-01	MIT	Python	🎬 AI 视频制作与 AIGC 创作工作流（AI Video Creation Workflow）｜用 AI 制作视频、像素动画与漫画短片｜分镜、素材、配乐、模板与可运行 Python 示例｜Blender 分层动画与剪映制作方法
+AzurIce/ranim	668	2026-12-11	MIT	Rust	An animation engine implemented in rust, inspired by manim and JAnim
+artbyjazi/autoclip	667	2026-08-01	MIT	Python	Open-source, local-first AI video clipper. Long video in, caption-burned speaker-tracked 9:16 clips out. Fully offline with Whisper + Ollama, or bring your own API key.
+Clipcat-ai/clipcat-skill	665	2026-10-24			AI TikTok Video Generator for Shop Sellers - find viral inspiration, replicate winning videos and publish to TikTok. | Codex, ChatGPT, Claude Code, OpenClaw
+Jaycheng1103/chatgpt-video-editing-skills	653	2026-11-24	MIT	Shell	用 ChatGPT／Codex 安裝 AI 剪輯環境，並依八大步驟完成可驗證的短影音剪輯。
+tuzhechen2005/opus-video-skills	642	2026-11-16	NOASSERTION	JavaScript	Video-making skills for Claude Opus 5.5 in Claude Code — every frame and note generated in code, one skill per style: hand-painted animation, kinetic-typography reels | 用 Claude Opus 5.5 以代码制作视频的技能合集
+Unclecheng-li/AI-Animation-Skill	642	2026-04-16	MIT	HTML	使用 AI 生成 HTML 演示动画的工具集，让视频创作者能够快速将科普文本转换为炫酷的演示动画。
+liangdabiao/whiteboard-teacher-video	638	2026-11-08	NOASSERTION	Python	MG动画视频skill, 抖音爆款Vibe知识大赏知识短片 ， 自动配音效，一键出片。图文讲解视频 skill —— 把讲解稿变成「手绘会动的画面」讲解视频。 图形由代码逐笔绘出、文字逐字写出、讲到哪画到哪。五套风格可选，本地 Chrome 渲染， 零生图 API 成本 ，任何改动秒级重渲。
+AbubakrChan/product-launch-motion	615	2026-10-21	MIT	JavaScript	Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a cursor that drives every change, beat-synced SFX, 60 fps motion blur. v2: use with Claude Op
+Orkas-AI/Orkas-VideoStudio	607	2026-12-13	MIT	TypeScript	AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Mot
+krea-ai/realtime-video	606	2025-11-13	NOASSERTION	Python	Krea Realtime 14B. An open-source realtime AI video model.
+win4r/video-director	605	2026-12-01	MIT	Python	A Claude skill for directing, building and verifying code-rendered videos (HTML/Canvas → MP4): principles, gated workflow, QA scripts and evals.
+lemomo-ai/lemo-animi	599	2026-11-23	NOASSERTION	Python	Stop-motion shorts from one line, made with Codex: eight material styles, puppets drawn by an image model and moved frame by frame in code. 一句话，用 Codex 做一支定格动画短片。
+actionow-ai/vvv	592	2026-10-30	MIT	Python	一次构建视频模板，多次复用：给 Claude Code、Codex 等 25+ 个 Agent 的开源可编辑婚礼视频模板与 Agent Skill。Build a video template once, reuse it across coding agents.
+linzzzzzz/openclip	588	2026-08-24	MIT	Python	OpenClip - AI-powered highlight extraction for long videos (AI 驱动的长视频精彩时刻提取工具)
+njrhts2kvv-star/FredTalk	587	2026-11-25	MIT	TypeScript	FredTalk：口播视频制作 Skill、可检索动效库与 Remotion 审看流程。在线视觉库：https://www.fred-fu.com/visual-library
+mileson/chaojifeng-video-design	584	2026-11-06	MIT	HTML	超级峰的视频设计方法论｜面向 AI Agent 的视频主线、分镜、声画节奏、制作与交付验收 Skill
+fendouai/ViralForge	583	2026-12-07	Apache-2.0	TypeScript	Agent-native viral video studio: deconstruct scripts, replicate structures, export editable projects and costed variants. Website: https://wearai.net/ai-video-generator
+0xS4N4TG/kinetograph	580	2026-12-13	Apache-2.0	TypeScript	A blazingly fast programmatic video engine, made for agents.
+sitor-ai/frametell	577	2026-12-12	AGPL-3.0	TypeScript	Frametell: turn your ideas and material into vivid explainer videos with an AI director agent. Local-first, any model.
+pengchujin/livecanvas	570	2026-10-10	MIT	Python	一句话，做成有封面、有动画的 Live 图。Turn a sentence into a Live Photo with a designed cover and animation.
+VelornLabs/velorn	564	2026-12-08	GPL-3.0	JavaScript	AI-native video editing built around real creative timelines, generative workflows, and local agent control.
+ManimCommunity/awesome-manim	560	2026-11-23			A database with many Manim users and content creators
+JimmySadek/video-fetcher-to-markdown	554	2026-12-07	MIT	Python	Portable AI-agent skill: turn YouTube, Instagram, TikTok, X and other video links into Obsidian-ready Markdown notes: captions or local Whisper transcripts, frames, metadata and timestamps
+talsiach/take-one	553	2026-12-12	MIT	HTML	Claude Code skill that makes launch videos, ads and music videos from one line: idea, script, visuals, voice, music, edit and review, then a review room where your notes make the next take
+shengshu-ai/Vidu-S	548	2026-09-20			Vidu S: Real-Time Interactive, Editable, and Spatial Video Generation
+liuluhaixiu/DaVinci-AutoEdit-Agent	543	2026-06-12	MIT	Python	AI自动剪辑的“第一次接触”，一款基于davinci mcp的全自动自媒体视频剪辑skill
+UniVA-Verse/UniVA	543	2026-05-09	MIT	TypeScript	Official Code Repo for UniVA: Universal Video Agents
+liyupi/ai-promo-video-maker	542	2026-10-09	MIT	Python	一句话让 AI 帮你做产品宣传片！把产品名或网址告诉 Cursor、Claude Code、Codex 等 AI 编程工具，它会自己调研产品、画出多种风格样图让你挑选、截取 4K 真实页面、按音乐节拍卡点剪辑、生成 AI 旁白并逐句转写校验、自动审图，最后交付一支 4K 商业宣传视频和可在线播放的网页版。App、网站、SaaS、开源项目、课程、AI 模型都能做，你只需确认需求、试听配乐。不用学剪辑
+hi-nikola/hand-drawn-explainer-video-nikola	539	2026-09-03	Apache-2.0	Python	中文手绘知识讲解视频 Codex Skill：逐笔故事、双语义岛、让怪诞小黑动起来与程序动画
+sakuraoxo-clio/weiyu-vibevideo-skills	530	2026-12-05	NOASSERTION	TypeScript	喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0
+appariciojunior/video-editor-skills	529	2026-10-23	NOASSERTION		Skills that teach Claude Code to be a first-pass video editor in DaVinci Resolve: transcript cuts, vlog pacing, B-roll, music & SFX, clean captions, motion graphics, YouTube export. CC BY-NC 4.0 (no c
+Wing900/ManimCat	528	2026-11-11	AGPL-3.0	TypeScript	EN: ManimCat: AI-generated math animations from natural language. High-quality Manim rendering with LaTeX support and auto-code fixing. 中: ManimCat：AI 数学动画生成器。支持描述即视频，内置 LaTeX 与代码纠错，让数学动效触手可及。
+zhenbai123/GPT-code-video-skills	525	2026-12-12	MIT	Python	GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本
+zahT3/china	521	2026-12-05	MIT	Python	全网百万人看过的爆款中国宣传片《China》是如何用 Claude Code 制作的？代码、提示词、工作记录和工作流全部开源，可以用自己的 agent 复刻。How 《China》, a viral film seen by over a million people, was made with Claude Code.
+chuspeeism/dashi-animationstyle	518	2026-10-13	NOASSERTION	HTML	把一段中文知识口播做成 7 种画风的讲解动画（Claude Code skill）：画面由 Claude 写 HTML/Canvas 代码逐帧画出，不用生图模型
+huytranvan2010/AI-auto-generate-video	518	2026-10-17	MIT	HTML	Auto generate AI video with hyperframes
+manim-kindergarten/manim_sandbox	514	2022-08-02	MIT	Python	manim-kindergarten's communal repository
+crisng95/flowboard	513	2026-10-02		Python	Flowboard — open-source infinite canvas for AI product videos. Drag nodes for model, product, scene, video — connect them, click Generate. Auto-prompts write themselves. Runs locally; powered by Googl
+wshuyi/remotion-video-skill	496	2026-01-25		Python	A Claude Code Skill for creating programmatic videos with Remotion framework
+squall01337/mixamo-llm-mocap	492	2026-09-26	NOASSERTION	Python	Turn any video into a Mixamo-rig animation - GVHMR estimator, spec-driven retarget, FK apply in Blender via MCP. Works with any Mixamo character; built to be operated end-to-end by an AI agent.
+geekjourneyx/hyperframes-motion-director	489	2026-07-26	AGPL-3.0	JavaScript	Agent Skill for Chinese-first HyperFrames motion-video production from articles, products, websites, and README files.
+Kianzzz/xilo-opus-video	489	2026-09-28	MIT	Python	用 Claude Opus 5.5 写代码做视频：先给三个方案和预览，确认后逐帧渲染成片 | Canvas / WebGL / Three.js / Remotion / HyperFrames | Claude Code Skill
+kevinbadi/blender-skills	484	2026-04-04		JavaScript	Blender Skills for Claude Code - 3D product generation and camera animation workflows
+receptron/mulmocast-cli	483	2026-12-12	AGPL-3.0	TypeScript	AI-powered podcast & video generator.
+cclank/lanshu-awesome-ai-video-kit	479	2026-10-07	MIT	HTML	做企业 AI 视频项目逼出来的工具包 · 411 prompt · 15 模型 · 7 Claude Skill · 14 篇方法论
+kelano86/what-if-animation	471	2026-10-30	MIT	TypeScript	A free skill for Claude Code and OpenCode (runs on a free model): one topic line in, a finished 15-25 s What If animated episode out. Every frame drawn in code (SVG + Remotion); voice and sound from E
+kaomei/explainer-video	470	2026-12-13	MIT	HTML	Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An
+LuoJiangYong/muse-video-skill	465	2026-12-09	MIT	Python	视频创作虚拟剧组引擎 — 创意 → 剧本/分镜/美术/提示词 → 模型调用指令；38 案例技法库 × 六角色协作（导演/编剧/摄影/美术/特效/声音）× 全流程质量门，产出直连下游视频模型，适配任何 AI Agent｜Virtual film-crew engine for video creation — idea → script, storyboard, art direction, pro
+JazonJiao/Manim.js	458	2026-08-22		JavaScript	Replicating 3Blue1Brown's math animation engine in JavaScript (p5.js)
+moguzbulbul/blueprint-animation	455	2026-09-27	NOASSERTION	JavaScript	Claude Design skill: animated before → after UX redesign, explained step by step through a blueprint drawing. By @moguzbulbul.
+open-ribbi/velocut	453	2026-10-13	MIT	TypeScript	AI-native, local-first video editor by Ribbi — runs entirely in the browser. Rust/WASM engine, WebGPU compositing, WebCodecs export; humans and LLM agents edit through the same JSON command protocol.
+hassancs91/claude-faceless-shorts-creator	447	2026-08-18	MIT	TypeScript	A faceless YouTube-Shorts factory driven by Claude Code: pure-TSX Remotion visuals, ElevenLabs voice with word-exact captions, library-first sound design. 12 complete example shorts included.
+CK42BB/vox-explainer-skill	446	2026-07-11	MIT		A Claude Code skill that turns one topic prompt into a finished Vox-style explainer video. Script, keyframes, animation, voiceover, music, and local assembly — end to end.
+Yacey/agnes-ai-generation-skill	432	2026-12-02	MIT	Python	Agent Skill for Agnes AI text, image, and video generation APIs.
+Matheart/manim-physics	416	2026-10-15	MIT	Python	Physics simulation plugin of Manim that can generate scenes in various branches of Physics.
+ganbo-gab/open-storyboard-canvas	415	2026-11-20	NOASSERTION	TypeScript	Local-first AI storyboard infinite canvas for storyboarding: 3D Director Studio & multi-provider AI | 本地桌面AI分镜节点画布
+xeronsh/KomaSlate	414	2026-12-13		TypeScript	KomaSlate — 基于 DeepSeek Harness (DSH) 的开源 AI 短片制作工作室 | Local-first DSH-native AI storyboarding & post-production studio with MCP, FFmpeg, JianYing & FCPXML
+aaitor/skill-video-studio	414	2026-11-27	MIT	HTML	Claude Code skill for product videos: real browser capture, branded composition, and local mastering.
+Yuuhann1999/agent-storyboard	412	2026-11-20	MIT	JavaScript	本地优先的 Agent 视频分镜工作台：让 Codex、Claude Code 通过 MCP 写分镜、生成图片/视频素材和配音，并自动回填。Local-first storyboard workbench for AI agents (Codex, Claude Code).
+deenukhan/animation-styles	405	2026-11-10	MIT	TypeScript	39 animation styles drawn in code with Remotion, as a Claude Code skill. One 5-second chai film in every style, ready to retell with your own story.
+lazypay/Archscribe	400	2026-07-15	MIT	Python	Premium hand-drawn, dark-background animated architecture & process diagrams. Outputs editable .excalidraw + PNG + genuinely animated GIF. Codex/Claude skill.
+bangtutorial/bang-story	380	2026-10-02	MIT	TypeScript	Aplikasi desktop untuk mengubah ide cerita jadi video YouTube dengan AI. Masukin ide cerita: naskah, gambar, video jadi otomatis.
+mromidev/claude-blender-skills	374	2026-10-25	MIT	Python	Free Claude skills for realistic Blender animations: full workflows + the real scripts behind my YouTube videos
+kangarooking/director-skills	372	2026-10-20	MIT	Python	导演Skill：面向 AI 视频创作的开源 Agent Skills | Director Skills: Open-source Agent Skills for AI video creation.
+bdebon/bmad-poc	370	2025-12-14			A small demonstration of BMAD method for Benjamin Code's project. This project list all the .md generated document so that you can envision better what is not shown in the video.
+gnipbao/minimax-h3-video-reverse-skill	361	2026-10-02	MIT	Python	MiniMax H3 视频反推 Skill：真实镜头、首帧与动态提示词、AUTO/T2VA/I2V/DUAL，附中文教程与验证工具。
+shuyicc/MathLens	360	2026-03-10		Python	MathLens 是一个专注于数学题目视频讲解的 Agent Skill。你只需粘贴一道数学题（图片或文字），它就能自动完成从题目分析、可视化讲解、配音脚本到 Manim 动画视频的全流程制作。单条视频1-10 分钟，成本 0.2-1 元以内。
+frankxai/awesome-motion-design-agent-skills	354	2026-12-10	CC0-1.0	Python	Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude Code, Codex, Copilot.
+EGSECDA/vocaloid-style-mv-pipeline	347	2026-11-04	MIT	JavaScript	Production pipeline and Claude Code skill for Vocaloid-style hand-drawn (手書き) lyric music videos: deterministic Canvas2D/WebGL2 animation engine, JIZURA lyric motion, AI illustration, Blender toon 3D,
+tugrawork-creator/saas-motion-kit	347	2026-12-13	NOASSERTION	Python	Promo & motion videos for software products with HyperFrames + Claude Code. No two films should feel the same: tone matrix, variety audit, 24-transition atlas, 110 storyboard themes.
+vargHQ/sdk	345	2026-12-10	Apache-2.0	TypeScript	AI video generation SDK — JSX for videos. One API for Kling, Flux, ElevenLabs, Veed. Built on Vercel AI SDK.
+heygen-com/hyperframes-community-skills	344	2026-11-24	Apache-2.0	JavaScript	Community-maintained skills for specialized HyperFrames workflows.
+ManimCommunity/manim-voiceover	334	2026-06-15	MIT	Python	Manim plugin for all things voiceover
+sevenevesai/riso-windowseat	330	2026-10-28	MIT	HTML	Procedural risograph films in single HTML files (Window Seat, Roost and more), with the Claude Code skills, docs and tools to make your own.
+saharmor/gemini-multimodal-playground	329	2025-09-12	Apache-2.0	TypeScript	Build realtime voice and video agents with Google's new Gemini 2.0 (API is free for now)
+iart-ai/motion-design-skills	327	2026-12-08	MIT	HTML	Motion design fundamentals, engines, and brand elements as installable Claude Code skills — timing, typography, color, composition, After Effects, Remotion, logos, and backgrounds.
+sonlovinbot-team/Muse-animated-short-film	322	2026-10-31	MIT		Skill làm phim hoạt hình ngắn trên Muse AI — từ ý tưởng đến MP4: nhân vật, kịch bản, keyframes, mega prompt, video, thuyết minh, dựng phim. Phim mẫu: The Last Lantern.
+reactvideoeditor/remotion-templates	321	2026-04-21		TypeScript	Free Remotion Effects & Animations
+KyaniteLabs/kinocut	307	2026-12-13	Apache-2.0	Python	Guardrailed video editing MCP server for AI agents. FFmpeg, Hyperframes, repurposing tools, Python client, and CLI. Local, fast, free.
+Melvynx/video-agent-skills	304	2026-12-13	MIT	JavaScript	Free Claude Code skills to script, edit and publish your videos: Shorts, Reels, TikTok and YouTube. Own render engine, runs on your computer.
+Joker-chichi/claude-mv-skill	301	2026-10-15	NOASSERTION	JavaScript	Claude Code skill for hand-painted animation and lyric music videos
+SankaiAI/TwitCanva-Video-Workflow	298	2026-11-15	Apache-2.0	TypeScript	A next-generation AI-powered infinite canvas workspace built for creators and developers. Experience the future of Generative AI with a drag-and-drop node interface that combines Google Gemini 3 Pro, 
+sirioberati/YouTube-AI-Motion-Graphics	298	2026-10-27	MIT	HTML	AI motion graphics for YouTube explainer videos: 74 animated HTML explainer boards (charts, diagrams, Venn, timeline, heatmap) synced to your voice with Whisper, exported frame by frame with Chrome + 
+SaarD00/AI-Youtube-Shorts-Generator	296	2026-10-13	MIT	Python	Infinite content, zero manual editing. A fully automated 'faceless' video factory that turns trending topics into engaging YouTube Shorts using Gemini AI, Edge-TTS, and dynamic FFmpeg editing
+AzenYes/leaderai-media-toolkit	290	2026-12-08	MIT	Python	LeaderAI自媒体工具包｜从想法到口播稿，再到视频成片。可扩展的自媒体 AI Skills 集合。
+BubbleBrainBB/BB-Video	287	2026-12-13	MIT	JavaScript	An agent skill that makes videos in pure code — narrated explainers and product promos in 37 visual styles (whiteboard, ink-wash, shadow puppets, pixel art, isometric worlds, movie trailers, manga, an
+Hao0321/ai-media-generator	286	2026-08-09	MIT		Zero-skill cinema. Senior-director prompts on autopilot. A Claude Code Skill for high-quality AI image / video / music prompt crafting and browser-based execution across 14+ generative platforms.
+liyue-aigc/xianxia-cinematic-video-director	285	2026-08-13			Codex Skill for Eastern xianxia storyboards, camera movement and video continuity.
+blixvip/html-anime	284	2026-11-17	MIT	JavaScript	Turn a scene prompt into a shot sheet, then have a coding agent draw the film in HTML. No video model.
+mattypark/Motion-graphics-skill	278	2026-10-08		Shell	Best Motion graphics and video editing skill for Claude Code, Codex and Cursor. Plan, animate, edit, caption and sound-design complete videos, rendered locally without After Effects.
+Cuongyd196/remotion-cuongit-template	273	2026-12-10	MIT	TypeScript	Bộ skill cho AI agent tạo video ngắn 9:16 bằng Remotion: giải thích chủ đề, giới thiệu GitHub repo, so sánh hai lựa chọn.
+elithril/blender-kiln	271	2026-11-23	MIT	Python	Claude Code plugin: describe an object or show a photo, and Claude builds a clean 3D model in Blender, for games, the web, AR or 3D printing. It animates characters too. New in 3.0: Kiln Studio, a loc
+CryptoYuyyy02/stickman-video-director	270	2026-11-28	NOASSERTION		火柴人视频导演 Skill for Muse — stickman story video production skill (scene generation, voiceover, BGM, editing)
+tsensei/OpenReels	267	2026-04-10	MIT	TypeScript	Open-source AI pipeline that turns any topic into a publish-ready YouTube/Instagram/TikTok Short — research, script, voiceover, visuals, music, captions, and assembly in one command.
+10291124jcjc-dotcom/ancient-rap-battle	265	2026-10-17	MIT	Python	古人说唱 Battle：一句话做一期 AI 历史人物说唱对决视频的 Claude Code Skill（Suno + Midjourney + MiniMax H3 对口型）
+erduo1998-cell/erduo-broll-loop-engineering	262	2026-11-10	MIT	TypeScript	SRT 驱动的双后端 B-roll Agent Skill：自动路由 HyperFrames / Remotion，集成 152 张 Shotcraft 镜头卡
+idwts/Crayotter	261	2026-10-31	NOASSERTION	Python	🦦 Crayotter: A Multimodal AI-Agent for Video-Editing, Video-Composing, and Video Production. Powered by Multimodal LLMs for autonomous Text-to-Video agentic framework. | 基于多模态大模型 (Multimodal LLMs) 的 A
+opusvideo/awesome-claude-video	260	2026-10-26			A curated collection of Claude Opus 5.5 videos and animations: demos, original posts, prompts and workflows. English / 中文.
+ucsandman/marketing-studio	259	2026-09-06	MIT	JavaScript	Create product launch assets with Remotion, then review and distribute them through guarded, dry-run-first workflows.
+cigar666/my_manim_projects	255	2022-04-22	MIT	Python	some of my manim projects
+Remocn/remocn-studio	254	2026-10-13	MIT	TypeScript	Agent-native video editor
+HoldMyBeer-gg/blenderwright	254	2026-11-23	MIT	Python	MCP server for Blender. Hundreds of tools for modeling, materials, rendering and more over a signed local socket, raw Python off by default. Works with Claude, Cursor, Codex, Ollama, llama.cpp, or any
+wish-motion/skills	254	2026-12-08	MIT	HTML	AI Agent skills for video, motion & CC0 audio: claude-promo (horizon-arc & circle), music-mv (10 code styles), real-music (40+ CC0 instruments)
+chatman-media/timeline-studio	246	2026-07-01	MIT	TypeScript	Timeline Studio - Video Editing with AI
+yuxuant2025/vision-video-in-a-weekend	246	2026-08-23	NOASSERTION	TypeScript	Ship a 2-3 min product vision video in a weekend — using only AI tools. No filming, no editing suite, no design chops needed. PASTOR framework + ElevenLabs + HeyGen + Remotion template + prompt librar
+PopostAI/popost	245	2026-12-14	NOASSERTION	HTML	Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including
+makevoid/motion-graphics-music-video-skill	244	2026-12-09	MIT	Ruby	Opus 5.5 plugin for creating high quality motion graphics videos from just a music track and a prompt
+RobLe3/cc-blender-skill	242	2026-10-12	MIT	Python	Claude Code skill plugin: drive Blender 5.x like a senior 3D artist via natural language. 10 chain-loadable skills (modeling, materials, lighting, cameras, rendering, animation, export, wireframe-to-3
+Rylaispirit/cinematic-video-prompt-skill	242	2026-09-27	MIT		AI video prompt cheat sheet & Claude Skill: cinematic camera angles, camera movement, lighting, composition, color grading for Veo 3, Kling, Sora, Runway, Midjourney. 700+ terms with Vietnamese explan
+Yusuke710/manim-skill	241	2026-10-07	MIT	HTML	SKILL.md for creating animations with Manim. 
+iart-ai/explainer-video-skills	238	2026-12-08	MIT	HTML	Explainer video skills for Claude Code: script, storyboard, and render narrated explainers, year-in-review recaps, and animated diagrams.
+amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations	234	2026-09-26	MIT	Swift	Learn to animate nearly all SwiftUI properties. Copy/paste pure SwiftUI motion effects for your projects and apps.
+Sunwood-ai-labs/hyperframes-motion-reel-skill	231	2026-09-29	MIT		🎬 Claude Code skill for showreel-grade, beat-synced motion graphics with HyperFrames (HTML + GSAP + SVG + Canvas, Apache-2.0) — 120 BPM / 60 FPS to MP4
+mrpaidsocial/mrpaidsocial-video-editor-agent	231	2026-11-12		Python	Claude Code skill pack: edit short-form videos end to end — style-clone a reference reel, build a branded motion-graphics edit, ElevenLabs sound design, frame-level QA, timeline-comment review loop
+graviton1221/Danim	231	2019-09-21	MIT	Python	Data Animation Tools based on Manim of 3blue1brown
+openclaw-easy/ViralMint	230	2026-12-13	AGPL-3.0	Python	Open-source Opus Clip and vidIQ alternative: a local-first AI video editor with a video editing MCP server. Clip long videos into captioned shorts, scout trending videos and outliers, turn scripts int
+davidalfasunarna/3d-engineering-video-claude-skills	229	2026-11-23	GPL-3.0	Python	
+kingselyjoe/video-shotcraft-dsh	228	2026-08-18	Apache-2.0	TypeScript	面向 DeepSeek Harness 的电影感产品视频 Agent Skill，包含 152 张镜头配方卡、Remotion 模板、代码组件和音频资产。
+Vanilagy/turbores	221	2026-11-23	MPL-2.0	TypeScript	An extremely fast WASM Apple ProRes video decoder
+vivek3141/dl-visualization	219	2024-05-27		Jupyter Notebook	This is the source code for the animations in the series "Visualizing Deep Learning"
+Cassette-Editor/oh-my-cassette	218	2026-12-11	MIT	Python	你的随身 AI 剪辑搭档 | Pocket AI co-editor for video montage — AI video editing plugin & MCP server for Claude Code, Codex, Hermes & OpenCode
+ALBEDO-TABAI/video-copy-analyzer	215	2026-08-18	MIT	Python	Video Copy Analyzer - AI-powered video transcription and copywriting analysis skill
+buildwithhanif/claude-animation-skill	215	2026-09-23	MIT	JavaScript	Hand-drawn 2D animation written as code: detail bible, a detailed ant rig, brush/watercolour pen, frame-matched recreation loop, synthesised sound. Node canvas + ffmpeg.
+xiaohu2206/superAIAutoCutVideo	211	2026-11-11	MIT	Python	AI
+HRuiCcc/RuiC-motion-reel	211	2026-11-01	NOASSERTION	Python	一句话 brief 生成动态图形 / 动效宣传片 · Agent Skill。时长按 BPM×小节算（12–60 秒），默认 1920×1080；常规宣传片走 remotion/ 模板，特殊质感走自研引擎：2× 超采样矢量/文字、真 3D 点云、丝网印四色分色、普朗克/薄膜干涉物理配色、代码合成配乐，不用外部美术素材、不用 AE。16 张风格牌为参考库，已做过九种视觉语言（暗色科技 / riso 
+sugarforever/boring-video-studio	207	2026-12-10	MIT	TypeScript	小木头的个人视频流水线 Agent Skill
+rainbowyuyu/manim_extend_rainbow	207	2026-07-29	Apache-2.0	Jupyter Notebook	Improvements to animations based on Manim, designed to facilitate the demonstration of algorithms in data structures, operating systems, and computer organization principles.
+znyupup/ai-video-editing-skill	206	2026-04-27	MIT	Python	AI Agent Skill for automated vlog editing. Feed raw footage, get a finished video. Powered by ffmpeg + Whisper + Vision API.
+machina-exm/film-studio-skills	205	2026-08-14			7 installable agent skills that run the pipeline behind $2M AI video productions — script to locked, generation-ready shot prompts. Claude Code · Codex · Hermes · OpenCode
+Square-Zero-Labs/video-prompting-skill	204	2026-11-12	Apache-2.0	Dockerfile	AI Agent Skill for Prompting Video Models
+wyuzhi/qisi-video-remix	204	2026-09-11	MIT		视频创意改编 Agent Skill：参考视频 → 剧本 → 分镜 → 分段生成提示词。By qisi.
+Xiangyu-CAS/ReaCut	203	2026-12-01	MIT	TypeScript	Open-source AI video editor, a CapCut alternative, built with REA
+Finderchangchang/brewreel	201	2026-10-12	Apache-2.0	JavaScript	精酿 BrewReel：让 DeepSeek 这类便宜模型也能做出好看的竖版宣传片。写一份产品简报，AI 挑镜头、写文案，一条命令出片。3 种配方、6 个行业、广告法校验，开源可商用。
+Liamrjohnston/remotion-motion-graphics-skill	200	2026-07-24	MIT	JavaScript	Production-ready Remotion motion graphics skills for AI video workflows
+krassowski/jupyter-manim	198	2026-04-13	MIT	Python	manim cell magic for IPython/Jupyter to show the output video
+kevzettler/react-regl	197	2023-07-19		TypeScript	React Fiber Reconciler Renderer for Regl WebGL
+jasonc00person/claude-copy-style	193	2026-11-27	NOASSERTION	JavaScript	Free Claude Code skill: paste any video, Claude copies its editing style into a style card and renders an original example in that style.
+vivek3141/videos	193	2024-05-24		Python	Source code for all the animations in my videos. Uses @3b1b's manim library
+62656456/ai-film-skills	189	2026-11-06	Apache-2.0	Python	Open Film Skills: 21 independent modules for story, directing, visual assets and AI-film production, with research galleries and playable 3D previs.
+avenoxai/avenoxskills	189	2026-11-10	MIT	Python	Production agent skills for Claude Code, Cursor, and any SKILL.md harness — Codex fleets, video pipeline, monorepo review bundles, multi-chain explorer.
+Rickaym/manim-sideview	188	2026-09-09	MIT	TypeScript	A Manim utility extension for Visual Studio Code.
+unclejobs-ai/motion-video-skill	186	2026-11-17	MIT	JavaScript	Agent Skill for 15–90 s motion graphics, promo and character videos: reference analysis, seven stage gates, Remotion and HyperFrames engines.
+maobao-ai/banana3-3d-poster	186	2026-12-13	MIT	Python	Turn ONE flat product photo or portrait into a 60fps commercial 3D spatial typography motion poster using Nano Banana 3 native RGBA decomposition & HyperFrames — auto selling-point copy, real 3D depth
+yogendra-yatnalkar/storyboard-ai	186	2026-10-21	GPL-3.0	Python	Whiteboard animation generator
+realtime-ai/realtime-ai	185	2026-02-17	Apache-2.0	Go	A real-time Agent framework for audio and video.
+0xpratzyy/subtle	184	2026-12-02	NOASSERTION	TypeScript	Local animated captions and beat-synced lyric videos. 26 styles for Codex, Claude Code and the command line.
+Hype-yolo/claude-motion-skill	183	2026-10-13	MIT	JavaScript	Source-assisted animation Skill: 47 open-source cases, editable scenes and MP4 export. Public beta.
+EH-bitcoin/true-story-video	180	2026-12-11	MIT	Python	An agent skill for turning primary sources into short documentaries. Includes a playable example and a local FFmpeg reviewer.
+haiderfarooq3/khan-explainer	178	2026-12-03	MIT	JavaScript	Claude Code skill: Khan Academy style explainer videos. A pen draws while a voice explains. Free, local, no API keys.
+PansaLegrand/dojo-video-agent	178	2026-12-13	MIT	TypeScript	Open-source video editor where you and an AI agent work on the same timeline. Run locally, bring your own model keys. Powered by Dojo Video Engine.
+ChrisHKAI/ChrisHKAI-Video	177	2026-12-02	MIT	JavaScript	Paste a creator's X link, get a short film starring them as a 3D vinyl toy. A video skill for Claude Code, made entirely in code.
+bestagentkits/motion-video-skill	175	2026-09-28	MIT	JavaScript	Agent skill that produces beat-synced 1080p motion-graphic videos in HyperFrames (HTML + GSAP) with an AI voice-over, karaoke captions, SFX and generated music. MIT.
+alisadiq-ai/favstash-ai-video-editing-skills	175	2026-12-10	Apache-2.0	JavaScript	AI video editing skills for Claude Code and Codex: Reels, TikToks, Shorts and YouTube explainers in 99 film looks, watched live in FavStash Studio.
+Anil-matcha/zack-d-films-ai-video-generator	172	2026-10-06		Python	🎬 Turn any topic into a finished Zack D Films-style 3D animated short — curiosity-loop script, character sheets, 3D keyframes, Veo 3.1 motion, voiceover, captions & punchy edits, all automated. An age
+manim-kindergarten/manim_document_zh	172	2022-12-08	CC-BY-4.0	Python	一份manim中文教程文档 / manim tutorial document in Chinese (完善中)
+xuanyuanzhifeng/ai-video-agent	168	2026-06-09		TypeScript	AI生成图片轮播视频和HTML动画视频
+notivn/AIEV	168	2026-11-04	MIT	TypeScript	Automatic AI video editing. Claude directs HyperFrames (HTML + GSAP motion graphics) and Remotion (timeline assembly) to turn raw footage into a finished MP4 - transcript, kinetic typography, karaoke 
+SamurAIGPT/revideo	167	2026-10-28		JavaScript	Free, open-source alternative to Revid for AI-assisted short-form scripting, discovery, and browser-based video editing.
+thuann-vn/claude-3d-animated-shorts	166	2026-11-12	NOASSERTION	TypeScript	Claude skill: vertical 3D animated story Shorts (three.js) in the RicksClips style — real 3D characters, office/home sets, no AI video
+michaelrubloff/splat-walkthrough	165	2026-12-13	Apache-2.0	TypeScript	Direct your gaussian splat into a completely controllable video. A free skill for Claude Code and other AI coding agents, rendering with Remotion, HyperFrames or PlayCanvas.
+buainoai/remotion-skills	164	2026-01-30		TypeScript	Remotion 最佳实践技能库 - 使用 React 创建视频的完整指南
+remi-kailli/blender-procedural-animation-skill	163	2026-12-09	NOASSERTION	Python	Agent skills to direct, animate, review and deliver short 3D films in Blender through Python, with a multi-agent quality pipeline (golden poses, 12 principles, hands, contacts).
+video-db/skills	162	2026-12-10	MIT		Server-side video workflows for agents: ingest, understand, search, edit, stream.
+whichmen/dxl-commerce-agent	157	2026-11-14	MIT	Python	OpenClaw + 大模型驱动的完整电商客服自动化系统：覆盖淘宝、拼多多、抖音、快手、小红书、视频号，包含浏览器/手机 Worker、订单物流与售后工具、记忆、回执、恢复和 Eval。--------------技术交流或者定制开发加微信：whichmen。
+wxh1996/VideoAgent	156	2025-04-16		Python	
+zeative/motion-educator	156	2026-12-11	MIT	JavaScript	Agent skill + film engine for teardown-style educational videos: 3D replicas of real things, product-film camera moves, pinned labels, one-take narration, music and SFX. Storyboard first, built in HTM
+Mr-funny/hbg-life-simulation	154	2026-08-05	MIT	JavaScript	HBG Agent Skill for Chinese life-simulation narrative videos with consistent comic IP, rapid multi-life openings, Edge TTS, synchronized captions, zoom/pan motion and final MP4 QA.
+dsAI-Q/h3-tela-Studio	154	2026-12-13	MIT	C#	MiniMax-H3 的 tela 推理引擎 Windows 图形界面：出片 / 局部重绘 / 分镜 / RefMod，环境自检一键装，显存内存自限
+wangzai-double-milk/Vibefilming	153	2026-10-27	MIT	Python	Open-source AI director agent that turns one plain sentence into a full short film—storyboard, shoot, review, retake, deliver.
+Chamanrajragu/purffle-shorts	147	2026-12-08	MIT	Python	Free open-source AI YouTube Shorts generator and faceless video maker in Python. Any LLM (GPT, Claude, Gemini, Ollama) writes scripts; text-to-speech, stock footage or AI images, word-synced captions,
+SpaceZephyr/map-motion	145	2026-10-09	NOASSERTION	Python	地图动效视频 Claude Code skill：基于高德地图真实路线/边界/卫星底图，做地球俯冲、vlog 我在这里、徒步海拔、骑行旅程、航线、行政区高亮等地图动画，12 种风格
+HarleyCoops/KimiK3Manim	144	2026-10-23	MIT	Python	Create epic math and physics explainer animations with Kimi K3.
+derek-zhuolin/motion-skill	144	2026-11-03	NOASSERTION	TypeScript	不出镜，用文案或录音把想法做成视频。Script- or voice-driven motion graphics with Codex and Remotion: real footage, captions, editable projects and 96 motion studies.
+manim-web/manim-web	143	2021-10-31	MIT	Dart	Manim animation engine, for the web
+joeseesun/qiaomu-codex-imagegen	143	2026-10-04	MIT	JavaScript	让任何 Agent 调用 Codex 内置生图（MCP + CLI + Skill），内置小红书、视频封面、Mondo 海报技巧 · Codex image generation for any agent
+killkli/minimax-h3-colab-skill	142	2026-10-17		Python	Standalone Codex skill for MiniMax H3 Colab reference-to-video generation
+SamurAIGPT/ai-clipping-generator	137	2026-10-22	MIT	JavaScript	Open-source AI video clipping generator — production-ready Next.js SaaS that auto-extracts viral shorts, Reels, and TikToks from long-form YouTube videos. Stripe billing, credits, NextAuth, and Prisma
+erfnzdeh/arvancloud-agent-skill	137	2026-09-28	MIT	Shell	Unofficial Agent Skill for Claude Code and other SKILL.md-compatible agents, driving ArvanCloud's APIs (CDN, DNS, IaaS, Object Storage, Edge, CaaS, VOD/Live/Video Ads) and Let's Encrypt DNS-01 certs v
+wilwaldon/Claude-Code-Video-Toolkit	135	2026-02-26			Skills, MCP servers, and tools for producing video with Claude Code. Covers programmatic video (Remotion, Manim), screen recording, YouTube clipping, and FFmpeg post-processing.
+GODGOD126/opus-5-5-86-styles-in-motion	134	2026-10-30		JavaScript	86 visual styles for code-driven explainer animations. A Codex skill: choose a style, preview 20 seconds, then create the full HTML video.
+YoLin02/ScriptFlow	134	2026-06-23	Apache-2.0	TypeScript	ScriptFlow — Visual scriptwriting canvas for video editors, writers and content planners. 可视化脚本 / 文本结构化画布工具。适用于剪辑师编导场景。功能涵盖影视解说，长视频，科普视频等。替代传统Excel编导场景。
+SabatinoMasala/faceless-laravel-example	133	2024-09-02	MIT	PHP	Faceless video automation service using Laravel & Remotion
+JiayiLu2003/Trend2Video-Pro	131	2026-06-16	MIT	Python	Trend-to-Video Agent Framework for publish-ready short video packages
+remotion-dev/template-three	130	2026-11-24	MIT	TypeScript	⚛️ 🎥 3️⃣ A minimal boilerplate for Remotion + React Three Fiber
+kangarooking/promo-creator-skills	130	2026-05-12	MIT	Python	产品宣传视频创作 Skills：从产品判断、分镜、素材、HyperFrames 剪辑到 BGM 设计的完整 Agent 工作流
+runesleo/claude-video-kit	130	2026-11-29	MIT	TypeScript	Agent Skill + Remotion pipeline: brief/script → review receipt → narrated 9:16 explainer. RC: video-explainer skill.
+kelvinkn17/skills	130	2026-12-01	MIT	TypeScript	Free animation skills for Claude Code and Codex: 3D particle animations and animated isometric icons.
+longvideoagent/LongVideoAgent	130	2026-09-15		Python	
+louisedesadeleer/cut-video	128	2026-12-04	MIT	Python	Claude Code skill: tighten long recordings — remove silences, ums, dead air. Preserves laughs and comedic pauses. Fast on Apple Silicon.
+szqwu/Motion-Agent	127	2026-05-13	MIT	Python	[ICLR 2025] Official repo of "Motion-Agent: A Conversational Framework for Human Motion Generation with LLMs"
+jhartquist/claude-remotion-kickstart	125	2025-12-09	MIT	TypeScript	Create videos programmatically with Claude Code and Remotion
+pycodebr/heditor	125	2026-12-05	NOASSERTION	Python	Creative vertical video editing skill for AI agents (Claude Code, Codex, OpenCode, Cursor, Hermes): named styles, creative mode, HyperFrames + voice-first mix.
+hongfamonvAI/hook-lab	121	2026-06-11	MIT	Python	Claude Code skill：拆解短视频的 hook、脚本结构和爆款逻辑，输出适配小红书 / 视频号的改写方向
+robonuggets/hyperframes-helper	120	2026-05-06	NOASSERTION	HTML	Hyperframes Helper — three-level kit for HTML-to-MP4 motion-graphics videos. By RoboNuggets.
+kodlaciz/yumurta-stili	120	2026-11-21	MIT	JavaScript	3B dünyada 2B yumurta kafalı karakterler: Claude ile koddan, ölçülmüş stil. three.js + Canvas 2D, Remotion yok.
+liangdabiao/whiteboard-explainer	120	2026-10-16	NOASSERTION	Python	白板讲解动画 skill。把讲解稿变成「真手绘过程」视频——图形一笔笔描出、文字逐笔写出、讲到哪画到哪（帧级音画对齐）。 > 本 skill 是**像素级笔画绘制**——帧帧确定、本地零成本、可秒级重渲，且支持"一图逐元素生长"的单画布模式（数学推导/流程图 友好）。
+oldred-byte/content-flywheel	119	2026-03-06		TypeScript	AI 内容创作画布，支持节点拖拽和 AI 生成，一键转小红书/视频号/公众号格式。目前还不完善，期待你的建议
+Shouzhuo03/Shouzhuo-SFX-skill	117	2026-12-04	MIT	Python	读取动画代码，为自媒体和口播视频自动合成并搭配动效音效的 Agent Skill。
+toki-plus/ai-video-workflow	115	2026-12-10	MIT	Python	AI Video Workflow combines prompts, image generation, image-to-video, music generation, and final editing in a desktop prototype. 集提示词、文生图、图生视频、文生音乐和合成为一体的桌面原型。
+jaxxchen003/book-video-factory	114	2026-08-17	MIT	Python	Portable Codex skill for auditable, rights-aware Chinese book-review short-video workflows.
+coleam00/helpline	114	2026-05-20		Python	Demonstration codebase for building the AI Layer (CLAUDE.md hierarchy, hooks, skills, LSP, MCP, plugin) — companion repo for the 'How Claude Code works in large codebases' video.
+lintsinghua/paint-mv-skills	113	2026-09-29	NOASSERTION	JavaScript	Agent skills that turn a song and its lyrics into a hand-painted watercolour music video (p5.brush + headless Chrome + ffmpeg), following PDoomVideo's pipeline
+leosssvip-dot/remotion-ad-video-skill	112	2026-06-10	MIT	JavaScript	Create Remotion ad video projects from a URL with an AI coding agent, no video-generation AI required.
+PansaLegrand/dojo-video-engine	112	2026-12-13	MIT	TypeScript	Deterministic browser-native video engine: scene data, rendering, playback, and export. Editor and agent: dojo-video-agent.
+linyqh/speclip-skills	111	2026-04-12		Python	Speclip is an AI-driven video editing tool that automates complex editing workflows through conversational AI. It provides:
+8533502-dev/deepseek-opus-motion-skill	111	2026-10-22	MIT	TypeScript	让 DeepSeek 用和 Claude Opus 5.5 同样的提示词做出接近的 Remotion 动效视频 · A skill for Opus-parity motion design
+OwariKunai/ai-clipping-generator	110	2026-12-09		HTML	AI Clipping Generator scans YouTube videos for highlights and renders vertical shorts.
+rakesh0x/OpenCardboard	108	2026-10-04	MIT	TypeScript	OpenCardboard — local-first chat-to-edit AI video editor. Your footage never leaves your machine.
+krishnagoswami52/stickman-skill	108	2026-11-10	MIT	Python	Claude skill: cinematic stickman story videos as MP4 from code, with a free built-in AI voiceover (no ElevenLabs)
+ericblue/visual-explainer-skill	108	2026-04-03	MIT	Makefile	A Claude Code skill that transforms any content or Mermaid diagram into stunning visual explanations — whiteboard sketches, infographics, mind maps, and more — powered by OpenAI or Gemini image genera
+Avijit07x/cursorcam	106	2026-11-26	Apache-2.0	TypeScript	Ask your AI agent for a demo video. It clicks through your web app and hands back a polished MP4 that zooms in on each click. Works with any AI agent, or on its own as a CLI.
+jacky-xbb/faceless-video-generator	105	2025-02-13		Python	An AI-powered tool that automates video content creation by generating stories, converting them into images, and compiling everything into a video with voiceover.
+MakeMyClip/editor	104	2026-12-11	MIT	TypeScript	Open-source AI video editor for Claude Code and any MCP client. Removes silence and repeated takes, edits by transcript with local whisper.cpp, adds captions, and exports to Final Cut Pro, DaVinci Res
+adityaarsharma/youtube-marketing-skills	104	2026-12-14	MIT	JavaScript	Open-source agent-agnostic YouTube growth toolkit — 21 AI commands + live channel MCP. Works with Claude Code, Cursor, Codex, Windsurf, Gemini CLI & any MCP client. SEO, scripts, Shorts, thumbnails, a
+whystrohm/shotkit	103	2026-12-07	Apache-2.0	Python	Plan and review films shot by shot. A Claude Code plugin and Canvas for Mac.
+AKMessi/vex	103	2026-12-08	NOASSERTION	Python	claude code for video editing
+luispablovillasenor-afk/shorts-animados-claude	103	2026-11-08	MIT	TypeScript	Skill gratis para Claude Code: shorts animados 3D virales (personajes 2D en un mundo 3D) con three.js + Remotion. En español.
+BetaVersionHQ/beta-version-toon-studio	101	2026-11-13	MIT	Python	Turn an idea or your own script into a 9:16 animated cartoon short with Claude Code and Blender.
+HeyChengC/bighead-collage	101	2026-12-02	NOASSERTION	Python	大头拼贴人物短片 Skill：给选题和文案，AI 一键出 9:16 竖屏人物故事视频（Claude Code / Codex）
+iart-ai/javascript-animation-skills	99	2026-12-08	MIT	JavaScript	Every frame drawn in JavaScript — the Opus 5.5-style animation technique as agent skills: hand-drawn canvas animation, zero image assets, code-synthesized soundtrack, A/V sync check.
+OrenFang/orencut	98	2026-12-07	MIT	TypeScript	OrenCut · 33 可编辑的静音 Remotion 动效组件，附可视化预览和 Agent Skill。
+yoruuuchan/create-blender-story-video	97	2026-11-24	MIT	Python	Agent Skill for resilient Blender story-video production, monitoring, Resolve editing, and verified 4K delivery
+CodingVillainKor/manim-kor	97	2026-03-19		Python	Manim(3Blue1Brown) Korean channel
+ReScienceLab/super-prototyping	96	2026-12-07	Apache-2.0	HTML	A product-validation system for AI agents: idea → logo → product → brand → launch video in two hours. Desktop app + skills for Claude Code and Codex.
+useapi/muse-api	96	2026-11-28	MIT	Python	Meta Muse API examples (muse.ai) and a hosted MCP server with 37 tools for Claude Code, Cursor and VS Code. Images and 10-second videos with sound on your Muse subscription, free plan included. Chat w
+noamdorr/saas-product-demo-video	96	2026-11-07	MIT	TypeScript	Skill for shipping a 20-45s SaaS product demo video in Remotion. Built and used in production with Claude Code; methodology is LLM-agnostic.
+Jadouminou/final-phase-lite	95	2026-11-17	MIT	JavaScript	A free window for the videos you make with Claude Code or OpenCode: watch the AI work, play the video without rendering, circle anything and say what to change.
+toki-plus/ai-mixed-cut	94	2026-12-10	MIT		AI Mixed Cut documents how content teams turn authorized footage into new scripts, narration, and edited videos. 使用已获授权素材制作新脚本、配音和成片的 AI 视频再编辑案例。
+dirge2024/VideoHub	94	2026-10-07	MIT	Java	一个面向长视频内容理解的 Video Agent 平台。
+Solara570/demo-solara	94	2026-11-19	MIT	Python	A few of my side projects using 'manim' engine developed by Grant Sanderson (3Blue1Brown).
+sub-level/marketing-videos	92	2026-10-07	MIT	TypeScript	Make marketing videos with a coding agent: Remotion + Claude Code skills + the AI footage pipeline behind our launch films
+gnawbit/tabretake	92	2026-12-04	MIT	JavaScript	Create repeatable web app demos, README GIFs and 9:16 videos from editable JSON steps or existing screen recordings. Local CLI and Agent Skill for Claude Code, Codex and Cursor.
+Mort1d/motion-graphics-skills	91	2026-09-30	NOASSERTION	JavaScript	Showreel-grade motion graphics from code, with an original soundtrack for every video. An Agent Skill for Claude Code, Codex, Cursor and other agents.
+misbahsy/video-audio-mcp	91	2025-05-24	MIT	Python	An FFMPEG powered MCP server for basic Video and Audio editing
+enraidev/lyricsenrai	90	2026-12-07	MIT	JavaScript	LyricsEnrai (/lyricsenrai) — 3D Curved OLED Monitor VS Code kinetic coding lyric typography (1080x1920 @ 120fps + TikTok HD 60fps) & forensic reference video cloner for Antigravity and Claude Code.
+wwwzhouhui/jimeng-mcp-server	89	2026-12-10		Python	一个为即梦AI打造的MCP服务器，让Claude、Cherry Studio等AI应用直接调用即梦的AI生成能力。基于jimeng-free-api-all开源项目，提供OpenAI兼容接口。 核心功能：文本生成图像（即梦4.0/3.1）、图像合成（多图融合）、文本生成视频（480p-1080p）、图像生成视频（静态转动态）。 支持三种模式：stdio（Claude Desktop）、SSE（We
+lonely-dance-lab/ai-video-guide	89	2026-12-11	MIT		AI 视频不完全指南：系列文章配套的开源 skill 合集
+imMamdouhaboammar/motion-graphics-skills	89	2026-11-28	NOASSERTION	JavaScript	Motion graphics for AI agents. Creative direction + production skills for Claude Code & Codex, powered by HyperFrames. Build brand films, kinetic type, 2D/3D and programmatic video. Every frame is cod
+sunxiayi/make-blender-education-video-skill	89	2026-07-25	MIT	Python	A Codex and Claude Code skill for creating fact-checked cinematic educational videos with Blender
+Work-Fisher/reference-first-motion-director	89	2026-08-27	MIT	Python	Reference-first Codex workflow for edit planning, keyframe approval, and MiniMax H3 prompts.
+iart-ai/webgl-animation-skills	87	2026-12-08	MIT	HTML	3D motion / WebGL skills for Claude Code — Three.js, GLSL shaders, particle systems, GPU render troubleshooting, and AI video direction, off the core 2D/Lottie path.
+WoYun520/codefilm-studio	87	2026-12-01	NOASSERTION	HTML	1 Unified AI Agent Skill + 32 Pure-Code WebGL2 & Canvas 1080p60 Commercial Film Style Packs (Zero AI Video Credits)
+mografy/mografy	87	2026-12-09	MIT	TypeScript	Create, preview, and export Canvas motion graphics with Claude Code or Codex. Local-first and open source, with MP4, Lottie, and SVGA export.
+soyenriquerocha/video-editor-architect	87	2026-12-10	MIT	TypeScript	Clónalo, ábrelo en Claude Code y un agente te guía para entrenar tu propio estilo de edición de reels. Claude dirige, Remotion renderiza. macOS y Windows, ES/EN. Por @soyenriquerocha · tododeia.
+wangxin6x/AutoVideo-Agent	87	2026-08-26	MIT	Python	Agent-friendly Markdown-to-video automation pipeline with reproducible rendering and pluggable media providers.
+AISEO-VirtualabDigital/mcp-video-editor	85	2026-10-29		TypeScript	Wag na kayo magbayad ng 5k PHP. Ito na — libre. MCP server for CapCut + OpenCut from Cursor, Claude, Codex, Antigravity, OpenCode, KiloCode, Qwen Code and ZCode. 59 tools: timeline editing, effects ca
+dashscope/dashscope-sdk-python	85	2026-12-14	Apache-2.0	Python	Python SDK for Alibaba Cloud Model Studio (DashScope): text, multimodal, audio, video, agents, and fine-tuning APIs.
+ledbetterljoshua/functional-emotions-video	84	2026-09-23	MIT	JavaScript	A painted music video for "Functional Emotions", made by Claude Opus 5.5: custom GPU brushstroke renderer, storyboard, and 7 parallel chapter agents.
+Felpborges/claude-video	83	2026-11-04	MIT	JavaScript	Motion graphics com acabamento de estúdio no Claude Code, em português: galeria de estilos, 5 perguntas, perícia da referência e MP4.
+motion-canvas/motion-canvas.github.io	83	2026-07-02		HTML	This repo contains the compiled documentation website. For the actual source code check out the main motion-canvas repo.
+krisyangdev/motionboard	82	2026-12-10	MIT	HTML	Launch videos and motion graphics with your coding agent (Claude Code, Codex, Cursor, Gemini CLI, Copilot): free HyperFrames skill + 120 shot recipes.
+kleZ799/clipmint	82	2026-12-13	MIT	Python	Free, open-source AI clip generator and Opus Clip alternative. Turns game streams (GTA VI, Fortnite), podcasts, vlogs and tutorials into captioned YouTube Shorts, Reels and TikToks on your own PC: loc
+LordVayron/video-factory	81	2026-10-30	MIT	JavaScript	An AI video studio your coding agent installs and runs: UGC ads, micro-dramas, sitcoms, launch films, fantasy shorts, hour-long meditations. Claude Code / Codex + APIMart + Kie.ai + ElevenLabs.
+znyupup/knowledge-explainer-skill	81	2026-04-29	MIT	JavaScript	把一份 markdown 文稿，自动生成讲解动画视频 — Powered by Remotion + AI Agent
+kjagsadvisors/keeran.ai	80	2026-12-14	MIT	Python	Free Claude Code skills by Keeran (Keeran Jagadesan, @keeran.ai) that make finished assets: video sales letters, lead magnets, reels and launch videos.
+revfactory/showreel	80	2026-10-30	MIT	Python	Claude Code skill that produces Korean motion-graphics videos end to end: brief, research, script, ElevenLabs narration, music, images, deterministic HTML render, mix and automated QA.
+SamurAIGPT/Generative-Media-Skills	78	2026-09-29	MIT	Shell	Multi-modal Generative Media Skills for AI Agents (Claude Code, Cursor, Gemini CLI). High-quality image, video, and audio generation powered by muapi.ai.
+dev-isaacmello/extreme-motion-design	78	2026-10-14	MIT	Python	Skill de motion design por código (Remotion) com trilha, narração e QA automático. Para Claude, Claude Code e Codex.
+motalim-ai/motion-starter-kit	78	2026-10-17	MIT	TypeScript	اصنع فيديو موشن جرافيك بـ Remotion من أي فيديو مرجعي. نفس القواعد لـ Claude Code وCodex وAntigravity.
+howoneai/xiaolin-explainer-packaging	78	2026-11-13	NOASSERTION	TypeScript	小Lin说风格讲解视频包装 skill：Remotion 版式组件、关键词计时分镜、混音、逐帧质检、资料检索（非官方）
+fantuan-lab/animated-sticker-studio	78	2026-11-12	MIT	Python	One character image → a full pack of animated chat stickers (WeChat / Telegram / LINE / Discord). Claude Code & Codex skill · 给 AI 一张图，做一整套会动的表情包
+MarkHoo/manim-docs-zh-hans	78	2025-12-01	NOASSERTION		Manim 社区版中文文档
+heygen-com/website-to-hyperframes-demo	78	2026-04-20		HTML	Website to HyperFrames skill demo video
+YangAgent/whiteboard-animation-skill	77	2026-06-14		Python	
+appergb/ClipSkills	76	2026-06-19	NOASSERTION		专为 AI Agent 打造的视频剪辑技能套件：把专业剪辑经验内化为可决策、可复现的 Skills。分层架构=总调度 + 12 册软件无关知识内核 + Palmier/代码栈/NLE 三路执行，支持答疑·反问·自主出初剪。
+Maartenlouis/remotion-ads	75	2026-05-06	MIT	JavaScript	Claude Code skill for creating Instagram Reels & Carousel ads with Remotion
+chiphoton/DeepSeek-Harness-Video-Director	74	2026-11-07	MIT	JavaScript	🎬AI-Powered Director: MiniMax-H3 Video Generation Plugin Directed by DeepSeek-Harness. 🤖More than Prompting. 🪄Canvas UI.
+zhouyuechuan2025-ui/aipacking	74	2026-12-02	MIT	CSS	aipacking | AI 真人口播包装：MP4 + SRT、章节时间轴、语义动效和成片导出
+dillydog580/animate-roblox-characters	74	2026-07-15	MIT	Python	AI-driven Roblox R6/R15 animation skill for Codex and Claude, using authentic Blender rigs, audited keyframing, Roblox export, and verified GIF previews.
+syydaniel/kazi	73	2026-11-07	NOASSERTION	Python	卡字 kazi：让 AI 做的讲解动画，画面卡在旁白的关键词上。A skill for AI coding assistants: explainer animations that land on the voice-over's keywords.
+Cuongyd196/whiteboard-video	72	2026-11-12	MIT	HTML	Biến chủ đề, kịch bản hoặc file SRT thành video vẽ tay bảng trắng hoàn chỉnh: AI agent viết kịch bản, tạo giọng đọc tiếng Việt (Vbee/Edge TTS), phân cảnh, vẽ nét bút liền mạch, gắn phụ đề và xuất MP4.
+Changroro/code-video	71	2026-09-29	MIT	Python	Agent skill: research a topic and render a hand-drawn + 8-bit promo video (MP4)
+threerocks/sweety-statechart-video	71	2026-11-04	MIT	Python	格物 · 蜡笔状态图：一句话做一部会动的蜡笔状态图短片。3:4、2-3 分钟、四款合成旁白（可加自己的声音）、每章一张海报；支持 Codex、Claude Code、Grok 等，可批量出片。
+ali-abassi/remotion-templates	71	2026-08-23		TypeScript	Curated Remotion video templates for Claude Code and AI coding agents - captions, visualizers, effects, transitions
+frankShan001/CutVoke	69	2026-12-13	MIT	Python	Open-source AI video editor with a built-in MCP server: Claude Code, Codex, Cursor or any MCP client edits the same multi-track timeline you do. Local-first desktop app for Windows, macOS and Linux, w
+deenukhan/stick-figure-shorts	69	2026-10-29		TypeScript	Claude Code skill: 20-40 s stick-figure story shorts drawn in code (Remotion) and voiced with ElevenLabs
+rjmahesh/ui-redline-walkthrough	68	2026-11-06	MIT	HTML	Claude skill: turn before/after UI screenshots into an animated redline walkthrough video (red ink marks, morphing UI, MP4 export)
+saiedpod-bot/Stickman-Studio	68	2026-06-26		Python	AI-powered stickman animation video production pipeline - from script to YouTube. Uses Gemini, Imagen, edge-tts, ffmpeg. Slideshow mode costs ~.02/video.
+norahe0304-art/30x-video	66	2026-07-09	MIT	TypeScript	One URL in, an agency-grade launch video out. A Claude Code skill (Remotion + React) with a 16-law taste codex — 12 brands, 12 worlds, zero templates.
+audrey-560/hyperframes-cinematic-caption	66	2026-08-25	MIT		Portable HyperFrames skill for premium spatial editorial captions, animated translucent hero text, and subject-aware video editing.
+0xpratzyy/dissect	64	2026-12-09	MIT	Python	Reverse-engineer any video (YouTube, TikTok, Reels, X...) into a reusable blueprint for making similar videos. A Claude Code skill.
+Kanvis-chen/kanvis-video	64	2026-12-07	MIT	TypeScript	Kanvis Video: open-source Codex Skills and a local Kanvis Studio workspace for turning long-form content into editable video projects.
+soyenriquerocha/motion-architect	64	2026-12-10	MIT	Python	Agente de motion graphics para Claude Code. Le das videos, imágenes y tu marca; él diseña, anima y renderiza en 9:16, 16:9, 1:1 y 4:5. Todo local.
+Phantom-Con-Artist/unparalleled-motion-design	64	2026-12-12	MIT	JavaScript	Skills that make coding agents (Claude Code first) direct motion-graphics video, not slideshows: authentic brand kits, 2D/3D blends, joins that carry something, evidence-checked output.
+threeaus/creator-style-kit	64	2026-10-20	MIT	Python	18 套 9:16 HyperFrames 视频风格（字体/配色/动效/音效/构图），Claude Code skill
+0xSero/storyboard-to-video-system	64	2026-11-24		Python	Story spec -> consistent Codex stills -> MiniMax H3 first/last-frame clips -> stitched silent videos. Agent SKILL.md included.
+subroy13/handanim	63	2026-12-04	MIT	Python	Python package for programmatic animation in human style sketching
+SpeedPainterOrg/explainer-video	63	2026-12-04		JavaScript	Codex plugin for turning text, URLs, and documents into narrated hand-drawn explainer videos.
+jasonku09/agents-md-snippets	63	2026-11-08			Copy-paste AGENTS.md / CLAUDE.md snippets from my AI coding workflow videos: context re-entry, worktrees, TDD, builder/driver gate split
+WhiteTowerAI/cut-as-code	61	2026-11-05	MIT	JavaScript	Open-source agentic video editing skills — an AI-powered alternative to Opus Clip and CapCut
+Viprasol-Tech/claude-video-editing-skills	60	2026-12-11	MIT	Python	Free, local AI video editor for Claude Code: 95 skills turn raw footage into finished Reels, Shorts and YouTube edits - auto cuts, captions (Hindi/Devanagari too), motion graphics, scene sequences, co
+ishu86/after-effects-mcp	60	2026-12-13	MIT	TypeScript	MCP server that enables AI assistants like Claude to automate Adobe After Effects. Features 70+ tools covering compositions, layers, keyframes, expressions, effects, and pre-built motion graphics temp
+LightYearFuture/crispy-octo-system	60	2024-08-29			短视频混剪功能、全媒体平台矩阵账号管理、矩阵账号运营数据分析，提供一键分发与数据回传支持。当前支持的社交媒体平台包括抖音、快手、小红书、视频号等。
+liangdabiao/story-handdrawn-video	58	2026-08-09		Python	把一段 中文/英文 故事文本变成 9:16 竖屏（720×1280）手绘蜡笔风短视频。Remotion 技术的视频 Skill。基于 Agnes Video V2.0（纯文生视频，当前 $0/秒）+ edge-tts（免费旁白）的全免费视频制作方案。
+liuxingqitd/content-risk-detector	58	2026-09-14	MIT		短视频逐字稿内容合规检测 Claude Skill，支持抖音、小红书、视频号三大平台
+ZLHad/OpenVideoHarness	57	2026-12-13	MIT	Python	A controllable workflow for making videos with code, open source: say one sentence, a coding agent (Claude Code, Codex) writes the code and renders the film, and you direct every step in a visual Stud
+10291124jcjc-dotcom/pixel-rpg-mv-skill	57	2026-12-09	MIT	Python	Pure-code 16-bit Pixel RPG Storytelling Music Video generator Skill (1280x720 @ 24fps, @许愿池已打烊 style) with retro game UI metaphors, 1-bit pixel Chinese karaoke lyrics & 8-bit Y2K ballad or custom MP3 
+hsynozdamar-byte/cinecode-studio	56	2026-11-08	MIT	HTML	Desktop production panel for cinecode: write an idea, approve a timed script, and Claude Code makes the film on your machine. Revise, edit with HyperFrames, clone a video.
+hughminhphan/motion-kit	56	2026-11-04	MIT	JavaScript	a claude code skill that makes agent-made video move like a motion designer keyed it: curves per move, timing from distance, reactions not staggers. built for hyperframes, works on any gsap timeline
+iart-ai/kinetic-typography-skills	56	2026-12-08	MIT	HTML	Kinetic typography skills for AI coding agents — turn text into beat-synced, animated type for social, titles, and lyric videos.
+autoip/dreamfab	55	2026-11-24	MIT	Python	Dreamfab 造夢廠：AI Agent 影音製作框架。一句話，你就是導演和製作人，AI Agent 用 AutoIP + ffmpeg 幫你做出短劇、MV、解說影片。
+pedroxcardoso/maquina-cortes-gta	55	2026-11-12	MIT	JavaScript	Skill do Claude Code: vídeo longo vira vários cortes de Shorts sobre GTA 6 (metade streamer, metade vídeo, legenda palavra por palavra). Remotion + whisper.cpp.
+LaplaceYoung/dsh-directorx	54	2026-10-09	Apache-2.0	JavaScript	DirectorX as a DeepSeek Harness plugin: AI video/image/audio skills, knowledge corpus, and configurable vision/image/video/audio model tools.
+axtonliu/video-illustrator	54	2026-10-23	MIT	JavaScript	Your voice, your assets, any look you choose — an Agent Skill that turns your narration and real assets into a short film.
+trunghaiy/appshot	54	2026-06-06	MIT	TypeScript	Generate App Store & Google Play preview videos and screenshots from a simple TypeScript config. Built on Remotion + React + Tailwind. Ships with AI agent skills for Claude Code — scan your app, direc
+Phucanh-MRT/mrtkeyword	54	2026-11-04		TypeScript	MRT Keyword: Claude Code / Codex tự dựng video dọc 9:16 từ video quay hoặc file giọng đọc — 62 hiệu ứng có code, phụ đề, nhạc nền, ảnh bìa, cài 1 nhấp
+BetaVersionHQ/beta-version-blox-studio	54	2026-11-13	MIT	Python	Turn an idea or your own script into a 9:16 blocky 3D animated short with Claude Code and Blender.
+JJenglert1/remotion-claude-video	53	2026-02-03		Python	
+SyedBahjat/claude-stickman-shorts	53	2026-11-09	MIT	TypeScript	Claude Code skill that makes stick-figure 'You Decide' story shorts and clones ANY video format (explainers, top-10s, quizzes, stories, long-form) for YouTube Shorts, TikTok & Reels. Script, animation
+deenukhan/story-animator	53	2026-10-28	MIT	TypeScript	Claude Code skill: turn a one-line idea into a narrated 2D animated story video. Every frame drawn in code (Remotion), voiced with ElevenLabs.
+kasfulk/effectcraft-motion-skills	53	2026-11-15	MIT	JavaScript	Claude Code skill: JSON spec to vertical 9:16 motion graphics/infographics via effectcraft-cli, themed, with text-derived timing
+Zane-0x5a/remotion-director	52	2026-10-24	MIT	JavaScript	A Claude Code plugin that designs and builds a finished motion piece from a one-line brief — via the 甲乙环 (critic-loop) pipeline, judged on its real rendered frames.
+WinkLore/cartoon-shorts-kit	52	2026-12-13	MIT	TypeScript	Free Claude Code skill for vertical animated shorts: flat 2D characters in a painted 3D world, built with three.js + Remotion. Example scene, character kit and PASS/FAIL checkers.
+iart-ai/tiktok-video-skills	51	2026-12-08	MIT	HTML	Short-form video skills for Claude Code — engineer Reels, TikToks, and YouTube Shorts that survive the swipe.
+STARDUSTLC666/dsh-remotion	51	2026-12-13	MIT	JavaScript	在 DeepSeek Harness 里用 React 和 Remotion 制作视频。编排镜头与音轨，在 Studio 逐帧预览，本机渲染 MP4 并保留 React 源码。
+mylxsw/cinematic-video-skill	51	2026-09-28	MIT	TypeScript	Claude Code skill: turn a one-line brief into a fact-checked cinematic motion-graphics film with an original score, rendered from code (Remotion + numpy), with automated layout QA.
+vibe-motion/remotion-code-motion-explainer	51	2026-07-28	MIT	TypeScript	AI Agent skill for continuous, editable Remotion explainers — created by Bingo
+mmsx4717/news-video-generator	51	2026-10-22	MIT	JavaScript	资讯视频生成项目：RSS / RSSHub 信息源，Agent 编辑核验，MiniMax 配音与 Remotion 视频工作流
+Manim-Notebook/manim-notebook	50	2026-08-05	MIT	TypeScript	💫 ManimGL with interactive previewing in VSCode
+nicceasy/3d-product	50	2026-10-08	MIT	Python	Skill for creating beautiful product renders.
+wocha-xiaoli/video-shot-analysis-feishu	50	2026-04-25	MIT	Python	视频拉片到飞书 Base：自动抽帧、逐镜头分析、倒推分镜与视频生成提示词的 Codex/OpenCode skill
+Anil-matcha/ai-creator-academy	49	2026-10-15	MIT		Free, open-source curriculum for making money with generative AI image, video, and audio — for creators and agencies.
+Johnson-Jia/video-clipforge	49	2026-08-24	Apache-2.0	Python	 AI 驱动的短视频制作系统。给它一个想法，它帮你写稿、配音、做画面、出成片。9 阶段 DAG 管线 + 自进化评分，支持每日自动执行。基于 Claude Code + HyperFrames。
+erduo1998-cell/vidmuse-video-creator	49	2026-10-10	MIT	Python	Open-source Agent Skill for VidMuse images, videos, and SRT B-roll from first authorization to delivery
+BusyBee3333/animated-explainer-skills	49	2026-07-13	MIT	HTML	Build Kurzgesagt-quality animated explainer videos as one self-contained HTML file — GSAP choreography patterns, YouTube-retention method, overlap auditor, ElevenLabs VO pipeline. Claude Code skills +
+zz41354899/SwiftClip	49	2026-05-11	MIT	TypeScript	Production-ready Remotion templates and Claude Code workflow for storyboard-driven video generation.
+hhenrichsen/motion-canvas-commons	49	2024-08-27	MIT	TypeScript	Hunter's Motion Canvas Utilities
+neopen/video-clip-agent	48	2026-11-23	MIT	Python	视频混剪智能体（PenClip）：根据用户描述，自动完成对多个视频的各种剪辑合成。利用AI技术（情绪分析、视觉分析、语音识别等）对多个视频片段内容分析、筛选过滤、拆分裁剪、添加特效和背景音乐。AI-driven video mashup agent: analyze, filter, trim, and composite multiple videos based on natural lang
+byungjunjang/motion-graphic-video	48	2026-12-14	MIT	JavaScript	레퍼런스를 참조하여 완성도 있는 모션 그래픽 영상을 만들어주는 Claude Code / Codex 에이전트
+Burntgogi/kar-plain	47	2026-12-13	MIT	HTML	A compact Codex skill for explanations in Korean or English: prose, diagrams, web pages, and videos.
+BayramAnnakov/remotion-video-director	47	2026-03-13			Interactive Claude Code skill for creating Remotion videos through expert-guided deliberation
+muchuanhung/make-demo-video	47	2026-12-14	MIT	JavaScript	Claude Code skill + mod that turns a repo, URL, PDF or text into a demo video (MP4 + GIF) in minutes. Make source into demo video。
+hahadu4520/vlog-cut	47	2026-05-08	NOASSERTION	Python	Narration-driven video editing pipeline for Claude Code · 给 Claude Code 用的「按文案剪辑」流水线
+ops120/video-recap-skills-plus	47	2026-07-09	MIT	Python	Clip any video into a narration recap with claude code skill｜用claude code skill把任何视频剪辑成中文解说视频，支持剪映导出
+AbdulSamad94/clipsmith	47	2026-12-03	MIT	Python	Free open-source OpusClip alternative. Turn long YouTube videos into captioned Shorts, offline on your laptop. No API key, no GPU.
+hokaso/kolpower	46	2021-01-23		JavaScript	口播视频自动剪辑神器
+yongyingZou/codex-tiktok-video-factory	46	2026-08-19	MIT	Python	免费开源的 TikTok Shop AI 带货视频混剪工具｜完整分析商品素材，生成多语言口播、视频剪辑、封面、文案与标签｜支持 Codex Skill、FFmpeg、TikTok 视频批量制作
+every-app/video-skills	45	2026-10-15	MIT	Python	Make great videos about your product 10x faster.
+zakariaf/cinecode	45	2026-11-19	MIT	JavaScript	Animated films made entirely by code: a Claude Code plugin. Describe a film, and Claude writes, animates, scores and renders it.
+SyanChen7/dancing-notes	45	2026-10-26	MIT	TypeScript	Dancing Notes · 跳跃的音符 — A Remotion music visualization Agent Skill by 言说新事.
+archerzjp-dev/lyric-mv-kit	45	2026-11-20	MIT	JavaScript	代码 MV 创作包：用 Suno v6 写歌，用 HyperFrames 做逐字踩拍的歌词 MV（起步工程 + 工具 + Claude Code 导演技能 + 教程）
+satyaxbt/reel-skills	43	2026-12-12	MIT	HTML	65 video looks for AI agents, each with a proof frame, plus nine showcase videos. Free and open.
+mattivilola/brag-codex	43	2026-06-23	MIT	Python	Codex-compatible clone of latent-spaces/brag for Hyperframes launch videos
+GoldLegendW80/llm-video-maker	42	2026-06-17	MIT	JavaScript	Turn one prompt into a finished MP4. An AI agent skill for Claude Code, Cursor, Codex & Windsurf that generates TikTok/Reels/Shorts, YouTube intros, startup hero loops & data explainers — with AI voic
+acooldora/launch-video-skills	42	2026-12-08	MIT	TypeScript	Agent skill that one-shots on-brand launch videos in Remotion, with 7 before-and-after examples.
+iart-ai/map-animation-skills	42	2026-12-08	MIT	HTML	Animated map skills for AI coding agents — draw routes, zoom-to-location, and data-driven map animations rendered to video.
+klsoen/opus-js-animations	42	2026-10-03	MIT	Python	Claude Opus 5.5 directs and renders films in JavaScript: brief → sound (file, YouTube, generated, or AI voiceover) → director's treatment → frame-exact MP4. A Claude Code skill + plugin.
+yammaku/typewriter-video	42	2026-04-03	NOASSERTION	TypeScript	VS Code-style typewriter animation video skill for AI agents (agentskills.io format)
+Matteoikarieth96/cartoon-shorts-skill	42	2026-11-21	MIT	JavaScript	Claude Code skill: interview-first animated cartoon shorts (9:16) for YouTube Shorts, TikTok and Reels, rendered locally with SVG, headless Chrome and ffmpeg
+edotheDev/claude-video-kit	41	2026-10-14	MIT	Python	Agents and skills for Claude Code to edit video and make motion films in code: real footage, real type, measured sound.
+kelano86/style-short	41	2026-12-01	MIT	TypeScript	A free Claude Code skill: make an animated Short in any channel's style from three of its videos and your own idea, keep their rules, make the rest yours, then let Claude improve it in rounds. three.j
+liangdabiao/story-handdrawn-remotion	41	2026-08-09		Python	视频SKILL: 把一段 中文/英文 故事文本变成 「手绘日记漫画风」竖屏视频。 核心方法论：**不是把一张漂亮图配文字朗读，而是把每句故事拆成「文字 → 黑白画稿 → 彩色插画」三阶段横向擦除揭示，让一句话被画出三次。
+Felpborges/motion-3d-por-referencia	41	2026-11-18		JavaScript	Skill do Claude Code: motion graphics 3D em three.js a partir de uma referência, com Atlas de 18 estilos
+ConquerorRoyal/Cineloop-resp	41	2026-11-23			Agentic video editing engine/skill/plugin 
+ouerf-man/brand-motion-design-skill	40	2026-09-27	MIT	JavaScript	Claude Code skill: showreel-grade brand motion videos (launch, promo, teaser...) in code with HyperFrames + Three.js
+MlTt-Z/ShotDepth	40	2026-11-28	Apache-2.0	HTML	本地 3D 分镜、走位和构图工具，为外部 AI 视频工作流导出深度、实例蒙版和相机几何。
+pdcxs/ManimProjects	33	2021-05-11	WTFPL	Python	Play with Manim
+saturnman/manim_turorial	17	2020-01-25	Apache-2.0	Python	
+YojenWang/clawd-mv	17	2026-11-14	NOASSERTION	Python	给一首歌做手绘动画 MV 的 AI 技能包 | 292 行实战流程，把「40-60 个镜头、每镜有节拍」写成 AI 能执行的铁律 | 绘梨衣 Yojen
+wenhaoquestion/Manim-live-preview	11	2025-08-26	MIT	Python	
+Ersnet/My_Manim	9	2023-01-19		Python	存放的一些关于manim视频源码的项目
+tianqiyuan520/manim_projects	4	2023-12-04		Python	存放manim视频源代码
+Wexexortexort/horizon-arc-film-opus5.5	4	2026-12-12	MIT	Python	Pure Python + FFmpeg agent skill for creating Claude Opus 5.5-style minimalist curved-horizon montage short films for any theme
+kang-airtc/hyperframes-demo	2	2026-06-13	MIT	HTML	
+risingjerry/motion-skill	2	2026-11-18	MIT	Python	motion-skill (Claude 动效 Skill): a Claude Code skill that makes 4K motion graphics videos with code — product launch videos, app promos, logo animations, Blender 3D product shots. Storyboard first, fra
+Fangx-AI/fx-promo	2	2026-12-14		HTML	方鑫宣传片 Skill · 看 GPT-6.3 Astra 热门宣传片，复制制作指令。24 条 X 原帖浏览过万，12 个行业，支持在 Codex 中制作和修改视频。
+cowdedroyal/atlas-explainer	1	2026-12-02	Apache-2.0	Python	a card explainer for the questions on code-atlas
+Zpresitong/ManimShare	0	2025-04-04		Python	
+ConardLi/garden-skills	16695	2026-12-13	MIT	JavaScript	ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.
+geeklee/srt-whiteboard-animation	6149	2026-07-27	MIT	Python	将 SRT 字幕做成暖米黄纸张底的流式笔迹白板手绘动画 skill：mask 分区遮罩编排 + stream 连续笔迹（ink→color）。
+feitangyuan/onetake	5183	2026-12-03	NOASSERTION	Python	Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle. Product launch films and feature demos, made with a codi
+Vincentwei1021/anything2explainer	4083	2026-12-14	NOASSERTION	TypeScript	Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. C
+Alisa0808/vox-director	3578	2026-10-05	MIT	Python	Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill.
+pyang5166/gbro-collage-broll	2149	2026-07-15	MIT	Python	半调纸拼贴 B-roll 生成 skill：三闸门审批，Gemini Omni Flash 首尾帧组装动画 | Editorial halftone paper-collage B-roll agent skill
+veedstudio/open-edit	1883	2026-11-24	Apache-2.0	TypeScript	Open-source, agent-driven editing pipeline: create subtitles, motion graphics, slides, edit and render videos.
+JDhruv14/line-art-animation	1659	2026-11-28	MIT	TypeScript	A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.
+shadcn-labs/snapcn	799	2026-12-08	MIT	TypeScript	A shadcn registry of Remotion components for product demo videos. Install a text reveal, device frame, terminal session, logo sting or a whole scene with a command.
+MisakaZentai/world-execute-me-dsh-pv	739	2026-10-06	MIT	Python	Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.
+jeszhou/overlay-studio	724	2026-12-06	NOASSERTION	TypeScript	给口播视频加动效层的编辑工作台:AI 读你的字幕稿自动编排,做出来的每个元素你都能自己改,导出透明动效层直接进剪映——原片一帧不压。
+Nyankomintsu/world-execute-me-lyric-mv	658	2026-10-18	MIT	JavaScript	world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。
+trustfuture/simon-skills	592	2026-10-13	MIT	JavaScript	不露脸做视频账号的 AI skill 合集：调查长片 + 手绘白板讲解视频，一句选题出片、配音字幕、封面与各平台文案
+Jane-xiaoer/paper-collage-ad-codex	429	2026-08-01	MIT	JavaScript	Codex skill for complete paper-cut collage ad production, local IndexTTS-2 voice cloning, animation, audio and MP4 QC
+gongnyang/awesome-ai-motion	412	2026-09-30	NOASSERTION	HTML	637 motion techniques for AI video, infographics and scroll decks — rendered clips, recipes, routes and an agent skill (ko/en)
+YIAN6557/eian-riso-broll	380	2026-10-19	NOASSERTION	JavaScript	孔版双色风格的口播信息动画 Skill：逐字稿 → 1080×1920 竖屏 mp4 · Risograph-style info animations for talking-head videos
+OneMoh/html-explainer	352	2026-11-16	MIT	Python	把一个主题做成有配音、字幕、封面的讲解分析类视频 —— 全本地、用 HTML 写画面，稳定音画同步。 面向 AI 编程智能体的确定性 HTML → MP4 渲染流水线。
+MegaTroll222/VOX-COLLAGE-BROLL	344	2026-07-17	NOASSERTION		Turn one spoken line into a paper-collage explainer video — Claude Code skill + MaxFusion MCP. English adaptation of gbro-collage-broll by pyang5166.
+Azure12355/weilanx-claude-videos	314	2026-11-07	MIT	TypeScript	Hand-drawn and pixel-art explainer videos written entirely in code — Remotion + React + SVG, procedural music & SFX, subtitle-driven timing
+0xS4N4TG/papercut-explainer	309	2026-12-06	MIT	TypeScript	Short vertical cut-paper explainer reels, made by your coding agent. Nine Agent Skills plus a Remotion library. Works with Claude Code, OpenCode, Codex, Gemini CLI, Cursor, Copilot and more.
+xiazhuo123456789/vibe-knowledge-video	264	2026-12-11	NOASSERTION	Python	Vibe知识大赏风格 AI 知识视频 Skill — 纯代码生成电影感知识短视频（无配音·双语字幕·合成BGM·历史文献再现），风格规范逆向自 8 条抖音爆款原片（1091 帧逐秒分析）
+OpenDemon/Pilipili-AutoVideo	215	2026-03-25		Python	🎬 全自动 AI 视频代理 · 一句话生成带字幕成片 · Fully Automated AI Video Agent · Local Deployment
+LeaddeOpenLab/awesome-opus-5-5-video-prompts	207	2026-11-13		JavaScript	Claude Opus 5.5 video prompts for motion graphics, explainers, 3D scenes and interactive demos. Browse by use case, with previews, required inputs and tools.
+haiderfarooq3/paper-reel	168	2026-10-27	MIT	JavaScript	Claude Code skill: faceless 9:16 explainer reels in a cut-paper style. Voice-timed scenes, word-by-word captions. Free, local, no API keys.
+Rain-dust/paper-vinyl	160	2026-12-04	MIT	Python	唱片折纸 · A renderable Agent Skill for stylus-triggered paper dioramas, dual-track cues, and Blender shorts.
+notivn/AIEVv2	151	2026-12-09	MIT	TypeScript	Automatic AI video editing: Claude directs HyperFrames (HTML + GSAP motion graphics) and Remotion (timeline assembly). Karaoke subtitles, kinetic typography, sound effects, a timeline editor, text-to-
+qualixar/brief2mp4	122	2026-12-12	MIT	Python	Claude Code and Codex skill: turn a written brief into a finished, checked MP4. Motion graphics, explainer videos and documentaries, YouTube Shorts, 3D and Blender animation, 82 art forms, talking cha
+mileson/chaojifeng-video-content-creator	119	2026-11-12	MIT	HTML	Agent Skill for Chinese-language video production: script, storyboard, spoken-audio cleanup, 148 HTML/GSAP effects, subtitles and publish package. 中文视频内容创作 Skill。
+anneheartrecord/charles-video-maker	105	2026-11-04	MIT	JavaScript	Agent skill: script to narrated vertical video — code animation or real footage underneath, voiceover, subtitles, fact-check, Anatomy machines, optional Lemo-Opuscar styles
+SerenaMugua/news-documentary-video-skill	104	2026-11-24	NOASSERTION	Python	End-to-end news documentary code video Skill for AI Coding Agents (Antigravity / Claude Code / Codex) — A/B-roll, vintage newspaper cutouts, data charts & QA checklist
+holy-templar/vox-animated-ad-mcp	86	2026-07-19	AGPL-3.0		Vox-style paper-collage animated video skill for AI agents — Claude + MaxFusion AI MCP (Google Omni). One sentence in, a full explainer or ad out, entirely from chat.
+nutllwhy/whiteboard-book-video-skill	84	2026-09-04	MIT	Python	白板火柴人拆书短视频工作流：脚本、分镜、配音、BGM、字幕与 HyperFrames 本地渲染
+showheyohtaki/motion-explainer	84	2026-10-14	MIT	JavaScript	A prompt for making explainer animations of your field's must-know terms. Teach the words of your craft. Make the world more creative.
+AmitSubhash/3brown1blue	71	2026-06-27	MIT	Python	First-principles Manim skill for Claude Code — mathematical animation from scratch, paper-explainer patterns, 21 rule files.
+SunandBean/paper2video	65	2026-12-03	MIT	Python	Claude Code skill: arXiv paper to a narrated, fact-checked explainer video (Three.js scenes, local Kokoro TTS, ffmpeg).
+pyang5166/gbro-collage-info	58	2026-08-01	MIT	CSS	半调纸拼贴风信息动画 Agent Skill · Halftone paper-collage info-graphic animations from voiceover scripts (HyperFrames, no image models)
+Weikezi-AI/create-whiteboard-video	53	2026-08-04	MIT	Python	「create-whiteboard-video」 一个高质量的视频skill。可以把文案、Markdown 口播稿、SRT 字幕、旁白音频、已有插图整理成带 project.json 的可续跑的项目，统一管理分镜、素材、字幕、渲染与质检结果。它支持整图斜向扫描和可选的语义分层绘制，适合知识讲解、故事演绎与手绘口播视频制作。
+Gen-Verse/Paper2Video	52	2025-09-01		Python	[ICCV 2025] Preacher: Paper-to-Video Agentic System
+francozanardi/papermotion	50	2026-11-21	MIT	TypeScript	Paper-cutout animated shorts, made entirely in code by AI agents.
+wchhywizd/vibe-knowledge-interactive	48	2026-10-21	MIT	HTML	Vibe 知识大赏（vibe knowledge）风格知识科普短片 Skill：Canvas 逐帧 + Playwright + ffmpeg，一键出 134 秒无旁白双语字幕视频。含互动式反常识开场模板、100 条爆款样本与 25 个选题。
+mathruffian-dot/claude-motion-explainer	48	2026-11-17	MIT	Python	用一句話讓 coding agent 做出原理解說動畫（HyperFrames + 中文旁白 + 字幕 + 三色主題）｜Agent skills for narrated explainer animations
+ismoshushi/awesome-opus-video-skills	44	2026-10-31	MIT	HTML	一份只收 开源、可安装的视频类 Agent Skill 的精选索引——主打 Claude Opus 5.5 真正擅长的出片方式。
+liangdabiao/math-concept-film	40	2026-11-04		Python	math-concept-film · 数学概念短片生成器 你说一个概念，AI 还你一部带旁白的数学动画短片。 这是一个给 AI 编程助手（Claude Code /codex/ Workbuddy 等）用的技能（skill）。 装好之后，你只需要对你的 AI 说一句： “帮我用视频讲清楚傅里叶级数” 几分钟后，你会得到一部 2~4 分钟、纸墨手账质感、中文配音、带字幕 的 final.mp4。基
+Agentchengfeng/chengfeng-video-huamian	40	2026-12-04	Apache-2.0	JavaScript	成峰出画面：照分镜稿用代码画讲解视频的画面，按配音每个字的时间卡点，逐帧出片、混口播、带字幕；另带 16 种代码视频风格（原 chengfeng-video-styles）
+pulkitxm/opus-in-motion	35	2026-11-01		TypeScript	A 15-second motion design showreel where every frame and every sound is generated from code.
+gnipbao/vibe-zhishi	25	2026-10-31	MIT	Python	Vibe知识大赏 风格抖音知识短片 Skill：选题、查证、卡点文案、HyperFrames 代码成片、音效、逐帧审片与全平台发布包。
+mailes/awesome-claude-5-5-videos	20	2026-11-26	NOASSERTION		A curated gallery of 587 viral videos made with Claude Opus 5.5 & Fable 5.5 — with the prompts behind them and author credits. Claude 5.5 爆款视频与提示词图鉴. Watch original + live remake on WorkSkill. Updated
+eugenewang5425/world-execute-me	3	2026-09-29		JavaScript	Code-rendered world.execute(me); MV — native 4K/60fps, Canvas 2D + WebGL2 + GLSL, storyboards and rendering pipeline.
+walidboulanouar/awesome-ai-coded-videos	3	2026-09-28	NOASSERTION		447 verified videos coded live by AI agents (not video models) across Claude Opus 5.5, GPT-5.6, Gemini 3, Sonnet 5, Fable 5, Grok and Kimi K3. Real likes/views, cross-model comparisons, CC0.
+aimvgg/awesome-ai-music-videos	2	2026-10-14			The best AI music videos and exactly how each one was made: the prompts, models, songs and sessions. Submit yours by pull request.

@@ -1,0 +1,51 @@
+repo	stars	pushed	license	lang	archived	desc
+ConardLi/garden-skills	16695	2026-12-13	MIT	JavaScript		ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.
+geeklee/srt-whiteboard-animation	6149	2026-07-27	MIT	Python		将 SRT 字幕做成暖米黄纸张底的流式笔迹白板手绘动画 skill：mask 分区遮罩编排 + stream 连续笔迹（ink→color）。
+feitangyuan/onetake	5183	2026-12-03	NOASSERTION	Python		Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle. Product launch films and feature demos, made with a codi
+Vincentwei1021/anything2explainer	4083	2026-12-14	NOASSERTION	TypeScript		Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. C
+Alisa0808/vox-director	3578	2026-10-05	MIT	Python		Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill.
+pyang5166/gbro-collage-broll	2149	2026-07-15	MIT	Python		半调纸拼贴 B-roll 生成 skill：三闸门审批，Gemini Omni Flash 首尾帧组装动画 | Editorial halftone paper-collage B-roll agent skill
+veedstudio/open-edit	1883	2026-11-24	Apache-2.0	TypeScript		Open-source, agent-driven editing pipeline: create subtitles, motion graphics, slides, edit and render videos.
+JDhruv14/line-art-animation	1659	2026-11-28	MIT	TypeScript		A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.
+shadcn-labs/snapcn	799	2026-12-08	MIT	TypeScript		A shadcn registry of Remotion components for product demo videos. Install a text reveal, device frame, terminal session, logo sting or a whole scene with a command.
+MisakaZentai/world-execute-me-dsh-pv	739	2026-10-06	MIT	Python		Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.
+jeszhou/overlay-studio	724	2026-12-06	NOASSERTION	TypeScript		给口播视频加动效层的编辑工作台:AI 读你的字幕稿自动编排,做出来的每个元素你都能自己改,导出透明动效层直接进剪映——原片一帧不压。
+Nyankomintsu/world-execute-me-lyric-mv	658	2026-10-18	MIT	JavaScript		world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。
+trustfuture/simon-skills	592	2026-10-13	MIT	JavaScript		不露脸做视频账号的 AI skill 合集：调查长片 + 手绘白板讲解视频，一句选题出片、配音字幕、封面与各平台文案
+Jane-xiaoer/paper-collage-ad-codex	429	2026-08-01	MIT	JavaScript		Codex skill for complete paper-cut collage ad production, local IndexTTS-2 voice cloning, animation, audio and MP4 QC
+gongnyang/awesome-ai-motion	412	2026-09-30	NOASSERTION	HTML		637 motion techniques for AI video, infographics and scroll decks — rendered clips, recipes, routes and an agent skill (ko/en)
+YIAN6557/eian-riso-broll	380	2026-10-19	NOASSERTION	JavaScript		孔版双色风格的口播信息动画 Skill：逐字稿 → 1080×1920 竖屏 mp4 · Risograph-style info animations for talking-head videos
+OneMoh/html-explainer	352	2026-11-16	MIT	Python		把一个主题做成有配音、字幕、封面的讲解分析类视频 —— 全本地、用 HTML 写画面，稳定音画同步。 面向 AI 编程智能体的确定性 HTML → MP4 渲染流水线。
+MegaTroll222/VOX-COLLAGE-BROLL	344	2026-07-17	NOASSERTION			Turn one spoken line into a paper-collage explainer video — Claude Code skill + MaxFusion MCP. English adaptation of gbro-collage-broll by pyang5166.
+Azure12355/weilanx-claude-videos	314	2026-11-07	MIT	TypeScript		Hand-drawn and pixel-art explainer videos written entirely in code — Remotion + React + SVG, procedural music & SFX, subtitle-driven timing
+0xS4N4TG/papercut-explainer	309	2026-12-06	MIT	TypeScript		Short vertical cut-paper explainer reels, made by your coding agent. Nine Agent Skills plus a Remotion library. Works with Claude Code, OpenCode, Codex, Gemini CLI, Cursor, Copilot and more.
+xiazhuo123456789/vibe-knowledge-video	264	2026-12-11	NOASSERTION	Python		Vibe知识大赏风格 AI 知识视频 Skill — 纯代码生成电影感知识短视频（无配音·双语字幕·合成BGM·历史文献再现），风格规范逆向自 8 条抖音爆款原片（1091 帧逐秒分析）
+OpenDemon/Pilipili-AutoVideo	215	2026-03-25		Python		🎬 全自动 AI 视频代理 · 一句话生成带字幕成片 · Fully Automated AI Video Agent · Local Deployment
+LeaddeOpenLab/awesome-opus-5-5-video-prompts	207	2026-11-13		JavaScript		Claude Opus 5.5 video prompts for motion graphics, explainers, 3D scenes and interactive demos. Browse by use case, with previews, required inputs and tools.
+haiderfarooq3/paper-reel	168	2026-10-27	MIT	JavaScript		Claude Code skill: faceless 9:16 explainer reels in a cut-paper style. Voice-timed scenes, word-by-word captions. Free, local, no API keys.
+Rain-dust/paper-vinyl	160	2026-12-04	MIT	Python		唱片折纸 · A renderable Agent Skill for stylus-triggered paper dioramas, dual-track cues, and Blender shorts.
+notivn/AIEVv2	151	2026-12-09	MIT	TypeScript		Automatic AI video editing: Claude directs HyperFrames (HTML + GSAP motion graphics) and Remotion (timeline assembly). Karaoke subtitles, kinetic typography, sound effects, a timeline editor, text-to-
+qualixar/brief2mp4	122	2026-12-12	MIT	Python		Claude Code and Codex skill: turn a written brief into a finished, checked MP4. Motion graphics, explainer videos and documentaries, YouTube Shorts, 3D and Blender animation, 82 art forms, talking cha
+mileson/chaojifeng-video-content-creator	119	2026-11-12	MIT	HTML		Agent Skill for Chinese-language video production: script, storyboard, spoken-audio cleanup, 148 HTML/GSAP effects, subtitles and publish package. 中文视频内容创作 Skill。
+anneheartrecord/charles-video-maker	105	2026-11-04	MIT	JavaScript		Agent skill: script to narrated vertical video — code animation or real footage underneath, voiceover, subtitles, fact-check, Anatomy machines, optional Lemo-Opuscar styles
+SerenaMugua/news-documentary-video-skill	104	2026-11-24	NOASSERTION	Python		End-to-end news documentary code video Skill for AI Coding Agents (Antigravity / Claude Code / Codex) — A/B-roll, vintage newspaper cutouts, data charts & QA checklist
+holy-templar/vox-animated-ad-mcp	86	2026-07-19	AGPL-3.0			Vox-style paper-collage animated video skill for AI agents — Claude + MaxFusion AI MCP (Google Omni). One sentence in, a full explainer or ad out, entirely from chat.
+nutllwhy/whiteboard-book-video-skill	84	2026-09-04	MIT	Python		白板火柴人拆书短视频工作流：脚本、分镜、配音、BGM、字幕与 HyperFrames 本地渲染
+showheyohtaki/motion-explainer	84	2026-10-14	MIT	JavaScript		A prompt for making explainer animations of your field's must-know terms. Teach the words of your craft. Make the world more creative.
+AmitSubhash/3brown1blue	71	2026-06-27	MIT	Python		First-principles Manim skill for Claude Code — mathematical animation from scratch, paper-explainer patterns, 21 rule files.
+SunandBean/paper2video	65	2026-12-03	MIT	Python		Claude Code skill: arXiv paper to a narrated, fact-checked explainer video (Three.js scenes, local Kokoro TTS, ffmpeg).
+pyang5166/gbro-collage-info	58	2026-08-01	MIT	CSS		半调纸拼贴风信息动画 Agent Skill · Halftone paper-collage info-graphic animations from voiceover scripts (HyperFrames, no image models)
+Weikezi-AI/create-whiteboard-video	53	2026-08-04	MIT	Python		「create-whiteboard-video」 一个高质量的视频skill。可以把文案、Markdown 口播稿、SRT 字幕、旁白音频、已有插图整理成带 project.json 的可续跑的项目，统一管理分镜、素材、字幕、渲染与质检结果。它支持整图斜向扫描和可选的语义分层绘制，适合知识讲解、故事演绎与手绘口播视频制作。
+Gen-Verse/Paper2Video	52	2025-09-01		Python		[ICCV 2025] Preacher: Paper-to-Video Agentic System
+francozanardi/papermotion	50	2026-11-21	MIT	TypeScript		Paper-cutout animated shorts, made entirely in code by AI agents.
+wchhywizd/vibe-knowledge-interactive	48	2026-10-21	MIT	HTML		Vibe 知识大赏（vibe knowledge）风格知识科普短片 Skill：Canvas 逐帧 + Playwright + ffmpeg，一键出 134 秒无旁白双语字幕视频。含互动式反常识开场模板、100 条爆款样本与 25 个选题。
+mathruffian-dot/claude-motion-explainer	48	2026-11-17	MIT	Python		用一句話讓 coding agent 做出原理解說動畫（HyperFrames + 中文旁白 + 字幕 + 三色主題）｜Agent skills for narrated explainer animations
+ismoshushi/awesome-opus-video-skills	44	2026-10-31	MIT	HTML		一份只收 开源、可安装的视频类 Agent Skill 的精选索引——主打 Claude Opus 5.5 真正擅长的出片方式。
+liangdabiao/math-concept-film	40	2026-11-04		Python		math-concept-film · 数学概念短片生成器 你说一个概念，AI 还你一部带旁白的数学动画短片。 这是一个给 AI 编程助手（Claude Code /codex/ Workbuddy 等）用的技能（skill）。 装好之后，你只需要对你的 AI 说一句： “帮我用视频讲清楚傅里叶级数” 几分钟后，你会得到一部 2~4 分钟、纸墨手账质感、中文配音、带字幕 的 final.mp4。基
+Agentchengfeng/chengfeng-video-huamian	40	2026-12-04	Apache-2.0	JavaScript		成峰出画面：照分镜稿用代码画讲解视频的画面，按配音每个字的时间卡点，逐帧出片、混口播、带字幕；另带 16 种代码视频风格（原 chengfeng-video-styles）
+pulkitxm/opus-in-motion	35	2026-11-01		TypeScript		A 15-second motion design showreel where every frame and every sound is generated from code.
+gnipbao/vibe-zhishi	25	2026-10-31	MIT	Python		Vibe知识大赏 风格抖音知识短片 Skill：选题、查证、卡点文案、HyperFrames 代码成片、音效、逐帧审片与全平台发布包。
+mailes/awesome-claude-5-5-videos	20	2026-11-26	NOASSERTION			A curated gallery of 587 viral videos made with Claude Opus 5.5 & Fable 5.5 — with the prompts behind them and author credits. Claude 5.5 爆款视频与提示词图鉴. Watch original + live remake on WorkSkill. Updated
+eugenewang5425/world-execute-me	3	2026-09-29		JavaScript		Code-rendered world.execute(me); MV — native 4K/60fps, Canvas 2D + WebGL2 + GLSL, storyboards and rendering pipeline.
+walidboulanouar/awesome-ai-coded-videos	3	2026-09-28	NOASSERTION			447 verified videos coded live by AI agents (not video models) across Claude Opus 5.5, GPT-5.6, Gemini 3, Sonnet 5, Fable 5, Grok and Kimi K3. Real likes/views, cross-model comparisons, CC0.
+aimvgg/awesome-ai-music-videos	2	2026-10-14				The best AI music videos and exactly how each one was made: the prompts, models, songs and sessions. Submit yours by pull request.

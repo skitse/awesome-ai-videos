@@ -1,0 +1,176 @@
+{
+ "HeyChengC/vibe-knowledge-film": {
+  "adj": 8,
+  "note": "看过《鸽子的迷信》《折叠》两段：插画舞台演心理实验、深色连续缩放讲机制，中文排版讲究，完成度很高"
+ },
+ "gnipbao/vibe-zhishi": {
+  "adj": 5,
+  "note": "看过九期成片封面：质感统一，中文标题排版讲究；规则来自投放数据"
+ },
+ "lemomo-ai/lemo-opuscar": {
+  "adj": 5,
+  "note": "瑞士平面风样片排版讲究、节奏清楚，99 种风格各有 demo"
+ },
+ "threerocks/sweety-handdraw-video": {
+  "adj": 5,
+  "note": "中文手绘逐笔描线，画面成熟，适合心理和情绪类讲解"
+ },
+ "0xS4N4TG/papercut-explainer": {
+  "adj": 6,
+  "note": "竖屏剪纸风，角色、视差和字幕都做得精致"
+ },
+ "iart-ai/motion-skills": {
+  "adj": 4,
+  "note": "样片风格多、色彩和字体完成度高"
+ },
+ "artemnovitckii/claude-animation-skills": {
+  "adj": 4,
+  "note": "16 种竖屏风格，样片丰富且各不相同"
+ },
+ "edenfunf/reelmimic": {
+  "adj": 4,
+  "note": "复刻出的 2D 动画角色可爱、镜头完整"
+ },
+ "gnipbao/story-to-handdrawn-video": {
+  "adj": 4,
+  "note": "中文手绘多种画风切换，画面好看（插图由生图模型出）"
+ },
+ "alchaincyf/huashu-design": {
+  "adj": 4,
+  "note": "中文版式和动画完成度高，视频只是其中一项能力"
+ },
+ "geeklee/srt-whiteboard-animation": {
+  "adj": 4,
+  "note": "中文白板手绘，手持笔逐笔画出，干净成熟"
+ },
+ "kaomei/stickman-video-director": {
+  "adj": 4,
+  "note": "火柴人加强对比色，画面冲击力强"
+ },
+ "dmtrKovalenko/fframes": {
+  "adj": 3,
+  "note": "样片有艺术感，转场流畅"
+ },
+ "Vincentwei1021/mg-styles-15": {
+  "adj": 3,
+  "note": "15 种 MG 风格差异明显，可当风格参照"
+ },
+ "andyhuo520/vibe-knowledge": {
+  "adj": 3,
+  "note": "中文知识短片多风格，信息密度高"
+ },
+ "JuneYaooo/rea-video": {
+  "adj": 3,
+  "note": "原片与复刻并排对比，拆解结果可信"
+ },
+ "HeyChengC/wallstreet-explainer": {
+  "adj": 3,
+  "note": "中文财经解读排版成熟；口播部分用数字人"
+ },
+ "Zane-0x5a/remotion-director": {
+  "adj": 3,
+  "note": "大字排版张力强"
+ },
+ "heygen-com/hyperframes": {
+  "adj": 2,
+  "note": "官方发布片精致，但横评里出片最慢"
+ },
+ "alchaincyf/huashu-motion": {
+  "adj": 2,
+  "note": "产品发布片质感好，偏商业宣传"
+ },
+ "OpenMontageInc/OpenMontage": {
+  "adj": 2,
+  "note": "电影感强，画面依赖生成模型素材"
+ },
+ "threeaus/creator-style-kit": {
+  "adj": 2,
+  "note": "竖屏数据卡风格多，偏模板"
+ },
+ "vibe-motion/skills": {
+  "adj": 2,
+  "note": "低多边形 3D 场景好看"
+ },
+ "fahniazz/claude-shorts-skills": {
+  "adj": 2,
+  "note": "竖屏 3D 卡通故事，完成度中上"
+ },
+ "wchhywizd/vibe-knowledge-interactive": {
+  "adj": 2,
+  "note": "中文互动式反常识开场，画面偏暗"
+ },
+ "BubbleBrainBB/BB-Video": {
+  "adj": 1,
+  "note": "中文白板风，画面偏素"
+ },
+ "HRuiCcc/RuiC-motion-reel": {
+  "adj": 1,
+  "note": "MG 宣传片中规中矩"
+ },
+ "JohnHeibel/PDoomVideo": {
+  "adj": 1,
+  "note": "卡通方块角色可爱但简单"
+ },
+ "vincentsch/explainroo": {
+  "adj": 0,
+  "note": "画面干净但偏简单；横评里出片最快"
+ },
+ "HKUDS/ViMax": {
+  "adj": 0,
+  "note": "视频生成模型出片，电影感强，不是代码渲染"
+ },
+ "HaD0Yun/CozyClay": {
+  "adj": 0,
+  "note": "3D 预演导出给视频模型，样片偏暗"
+ },
+ "alchaincyf/huashu-art-motion": {
+  "adj": 0,
+  "note": "首页样片是像素游戏仿作，看不出讲解能力"
+ },
+ "blixvip/MotionClone": {
+  "adj": 0,
+  "note": "样片是工具界面演示"
+ },
+ "staryone/motlab": {
+  "adj": 0,
+  "note": "样片是产品演示，不是成片"
+ },
+ "mografy/mografy": {
+  "adj": -2,
+  "note": "样片是界面演示，成片很简单"
+ },
+ "Lanqiao-Luca/ai-video-marker": {
+  "adj": -2,
+  "note": "样片是生图动画，偏方法说明而不是工具"
+ },
+ "cclank/lanshu-create-ai-presenter-video": {
+  "adj": -2,
+  "note": "主打数字人讲解员，不是代码动画"
+ },
+ "gnawbit/tabretake": {
+  "adj": -3,
+  "note": "样片是网页录屏，不算成片"
+ },
+ "digitalsamba/agent-video-toolkit": {
+  "adj": -4,
+  "note": "样片只有标题动画，看不出成片质量"
+ },
+ "Chamanrajragu/purffle-shorts": {
+  "adj": -4,
+  "note": "AI 图配字幕的营销号样式"
+ },
+ "haidrrrry/claude-remotion-skill": {
+  "adj": -5,
+  "note": "样片只有一个标题动画，看不出能力"
+ },
+ "ConardLi/garden-skills": {
+  "adj": 0,
+  "category": "动效与风格",
+  "note": ""
+ },
+ "tt-a1i/archify": {
+  "adj": 0,
+  "category": "其他",
+  "note": ""
+ }
+}

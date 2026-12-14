@@ -64,9 +64,9 @@ Opus 5.5（2026-09-22 发布）前后，用 AI 写代码做视频是两个时代
 ### 列表
 
 <!-- LIST:START -->
-共收录 **431** 个仓库：S 级 7 个，A 级 58 个，B 级 165 个，C 级 201 个。下面每类列出 S、A、B 级；C 级和全部字段见 [`data/repos.csv`](data/repos.csv)。
+共收录 **431** 个仓库：S 级 7 个，A 级 59 个，B 级 164 个，C 级 201 个。下面每类列出 S、A、B 级；C 级和全部字段见 [`data/repos.csv`](data/repos.csv)。
 
-**431** repos: 7 S, 58 A, 165 B, 201 C. Each section lists S, A and B; every repo and field is in `data/repos.csv`.
+**431** repos: 7 S, 59 A, 164 B, 201 C. Each section lists S, A and B; every repo and field is in `data/repos.csv`.
 
 图例：🆕 Opus 5.5 发布（2026-09-22）后创建 · 🧠 README 写明面向 Opus 5.5 级模型 · 📱 支持竖屏 · 🀄 支持中文 · 💰 必须付费 · ⚠️ 不可商用 · 🧪 通过第三方实测 · 👀 看过样片抽帧，部分参考了用户评价
 
@@ -282,9 +282,9 @@ Opus 5.5（2026-09-22 发布）前后，用 AI 写代码做视频是两个时代
 
 | 级 | 分 | 仓库 | ★ | 创建 | B 站最高播放 | 做什么 | 标记 |
 |:-:|--:|---|--:|---|--:|---|---|
+| **A** | 84 | [Nyankomintsu/world-execute-me-lyric-mv](https://github.com/Nyankomintsu/world-execute-me-lyric-mv) [样片](https://www.bilibili.com/video/BV186pc65E68) | 660 | 2026-10 | [121.2 万](https://www.bilibili.com/video/BV186pc65E68) | 用代码逐帧渲染的《world.execute(me);》同人歌词 MV，讲成与 Claude 的聊天 | 🆕🀄 |
 | **A** | 81 | [mexicat/pdoom-video](https://github.com/mexicat/pdoom-video) [样片](https://www.youtube.com/watch?v=5EoO5413dBY) | 4.1k | 2026-09 | [2.3 万](https://www.bilibili.com/video/BV1CQaV6oEAe) | 由 Claude 写代码渲染的歌词卡拉 OK 音乐视频，帧由歌曲时间决定 | 🆕🧠 |
 | **A** | 77 | [JohnHeibel/PDoomVideo](https://github.com/JohnHeibel/PDoomVideo) [样片](https://youtu.be/8j-hR4fJywU) | 3.1k | 2026-09 | [1010](https://www.bilibili.com/video/BV1DHhd6WEPP) | Claude Opus 5.5 做的 P(doom) 歌曲音乐视频的完整源码<br><sub>👀 卡通方块角色可爱但简单</sub> | 🆕🧠👀 |
-| **B** | 69 | [Nyankomintsu/world-execute-me-lyric-mv](https://github.com/Nyankomintsu/world-execute-me-lyric-mv) [样片](https://www.bilibili.com/video/BV186pc65E68) | 660 | 2026-10 |  | 用代码逐帧渲染的《world.execute(me);》同人歌词 MV，讲成与 Claude 的聊天 | 🆕🀄 |
 | **B** | 67 | [zahT3/china](https://github.com/zahT3/china) [样片](https://github.com/user-attachments/assets/fd29a0ce-001c-4222-89ee-8253418c479a) | 527 | 2026-12 |  | 百万播放宣传片《China》的代码、提示词与工作流，Claude Code 制作 | 🆕🧠🀄💰 |
 | **B** | 66 | [MisakaZentai/world-execute-me-dsh-pv](https://github.com/MisakaZentai/world-execute-me-dsh-pv) [样片](https://www.bilibili.com/video/BV1xCai6aE9g/) | 739 | 2026-09 |  | 代码逐帧渲染的 TUI 风格同人 PV《world.execute(me);》 | 🆕🀄 |
 | **B** | 62 | [sevenevesai/riso-windowseat](https://github.com/sevenevesai/riso-windowseat) [样片](https://seveneves.ai/riso/) | 330 | 2026-09 |  | 单个 index.html 用 Canvas 2D 与 Web Audio 程序化绘制的孔版印刷风短片，附配套技能与渲染工具 | 🆕 |

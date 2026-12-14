@@ -52,6 +52,8 @@ def load():
     bili = {}  # best Bilibili video per repo: (view, fav, bvid)
     for r in csv.DictReader(open(D / "bili_repos.tsv"), delimiter="\t"):
         bili[r["repo"].lower()] = (int(r["best_play"]), 0, r["best_bvid"])
+    for r in csv.DictReader(open(D / "bili_manual.tsv"), delimiter="\t"):  # hand-linked: the repo points to the video
+        bili[r["repo"].lower()] = (int(r["view"]), int(r["fav"]), r["bvid"])
     false = {l.strip().lower() for l in open(D / "bili_false.txt") if "/" in l and not l.startswith("#")}
     if (D / "bili_plays.tsv").exists():
         for r in csv.DictReader(open(D / "bili_plays.tsv"), delimiter="\t"):

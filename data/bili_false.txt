@@ -1,0 +1,13 @@
+# bili_plays.py matched these by name, but the videos are about something else (checked by hand 2026-12-14)
+motion-canvas/examples
+revfactory/showreel
+crisng95/flowboard
+talsiach/take-one
+ThinkFlowLab/OpenDirector
+eugenewang5425/world-execute-me
+JohnHeibel/ClaudeAnimationBase
+pengchujin/livecanvas
+krisyangdev/motionboard
+win4r/video-director
+SunandBean/paper2video
+kevinbadi/blender-skills

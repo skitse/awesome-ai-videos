@@ -3,7 +3,7 @@
 
 Usage:
   python3 gh_repo_meta.py links  FILE...        # print owner/repo slugs found in text files
-  python3 gh_repo_meta.py meta   SLUGS_FILE OUT  # write OUT tsv: repo, stars, pushed, license, lang, desc
+  python3 gh_repo_meta.py meta   SLUGS_FILE OUT  # write OUT tsv: repo, stars, pushed, created, license, lang, archived, desc
 """
 import json, re, subprocess, sys
 
@@ -30,7 +30,7 @@ def meta(slugs_file, out):
         parts = []
         for j, s in enumerate(chunk):
             o, n = s.split("/", 1)
-            parts.append(f'r{j}: repository(owner: {json.dumps(o)}, name: {json.dumps(n)}) {{ nameWithOwner stargazerCount pushedAt isArchived licenseInfo {{ spdxId }} primaryLanguage {{ name }} description }}')
+            parts.append(f'r{j}: repository(owner: {json.dumps(o)}, name: {json.dumps(n)}) {{ nameWithOwner stargazerCount createdAt pushedAt isArchived licenseInfo {{ spdxId }} primaryLanguage {{ name }} description }}')
         q = "query {" + " ".join(parts) + "}"
         p = subprocess.run(["gh", "api", "graphql", "-f", f"query={q}"], capture_output=True, text=True)
         data = (json.loads(p.stdout or "{}").get("data") or {})
@@ -38,14 +38,14 @@ def meta(slugs_file, out):
             r = data.get(f"r{j}")
             if not r:
                 continue
-            rows.append([r["nameWithOwner"], r["stargazerCount"], (r["pushedAt"] or "")[:10],
+            rows.append([r["nameWithOwner"], r["stargazerCount"], (r["pushedAt"] or "")[:10], (r["createdAt"] or "")[:10],
                          (r["licenseInfo"] or {}).get("spdxId") or "", (r["primaryLanguage"] or {}).get("name") or "",
                          "archived" if r["isArchived"] else "",
                          re.sub(r"\s+", " ", r["description"] or "")[:200]])
         print(f"{min(i + 40, len(slugs))}/{len(slugs)}", file=sys.stderr)
     rows.sort(key=lambda r: -r[1])
     with open(out, "w") as f:
-        f.write("repo\tstars\tpushed\tlicense\tlang\tarchived\tdesc\n")
+        f.write("repo\tstars\tpushed\tcreated\tlicense\tlang\tarchived\tdesc\n")
         for r in rows:
             f.write("\t".join(map(str, r)) + "\n")
     print(f"{len(rows)} repos -> {out}")
